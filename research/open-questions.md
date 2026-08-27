@@ -13,8 +13,7 @@ Tags: `[UNKNOWN]` `[MEASURE]` `[SPECULATION]` · link `EXP-NNN` when an experime
 | ID | Question | Notes | Owner / EXP |
 |----|----------|-------|-------------|
 | OQ-1 | What is the socket compatibility model? | String equality only (Mundusform) vs typed sockets + tags + height | EXP-001 |
-| OQ-2 | Is generation deterministic from seed? | Required for CI + any MP runtime path | EXP-002 |
-| OQ-3 | Bake-first vs runtime PlaceAtMe for v1? | Affects SkyMP, tooling, SKSE scope | `constraints/skymp.md` |
+| OQ-2 | Is generation deterministic from seed? | Offline pytest proves hash stability; SKSE parity TBD | EXP-002 / offline gen |
 | OQ-4 | Must CK navmesh touch-save remain mandatory? | If yes, “fully procedural” bake is incomplete | RQ-N4 in navmesh doc |
 | OQ-5 | Single interior cell vs multi-cell with load doors? | Bounds layout + nav portal complexity | engine constraints |
 
@@ -53,14 +52,12 @@ Tags: `[UNKNOWN]` `[MEASURE]` `[SPECULATION]` · link `EXP-NNN` when an experime
 |------|----------|---------|
 | 2026-08-27 | Research scaffold created; Mundusform graph-growth treated as Phase 0 baseline | `algorithms/layout-generation.md` |
 | 2026-08-27 | Yaw-only tile placement assumed until proven otherwise | `constraints/skyrim-engine.md` |
+| 2026-08-27 | OQ-3 provisional bake-first for v1; offline gen is CI truth | ADR 0003 |
 
 ---
 
 ## Resolved
 
-_None yet._
-
-<!-- Example:
 | ID | Answer | Link | Date |
-| OQ-x | … | EXP-00y / path | YYYY-MM-DD |
--->
+|----|--------|------|------|
+| OQ-3 | Provisional bake-first (SSEEdit→CK) for v1 authoring; runtime PlaceAtMe deferred to Phase 4. Revisit if SkyMP requires seed-only runtime earlier. | [ADR 0003](../docs/decisions/0003-offline-generator-and-ck-packaging.md) | 2026-08-27 |

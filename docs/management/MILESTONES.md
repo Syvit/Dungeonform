@@ -12,7 +12,7 @@ Version targets are intentional (semver); dates are not fixed — advance when a
 | --- | --- |
 | **Version** | `0.0.0-scaffold` |
 | **Status** | **done** (2026-08-27) |
-| **Goalposts** | GP-0.1 … GP-0.5 |
+| **Goalposts** | GP-0.1 … GP-0.6 |
 | **Demo** | Clone repo; read vision + goalposts; validate example JSON by eye / future tool |
 | **Changelog** | Initial scaffold commits |
 

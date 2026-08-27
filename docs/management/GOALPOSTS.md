@@ -51,6 +51,14 @@ Explicit pass/fail targets for Dungeonform. **This is the source of truth for pr
 | **Acceptance** | `docs/management/` has STATUS, PLAN, GOALPOSTS, TODO, BACKLOG, MILESTONES, RISKS, DoD, checklists, cadence. |
 | **Evidence** | [`docs/management/`](./) · management suite landed 2026-08-27 |
 
+### GP-0.6 — Offline generator + pytest green
+
+| | |
+| --- | --- |
+| **Status** | done |
+| **Acceptance** | `tools/dungeonform_gen` produces seeded layouts; `pytest` schema/generator/manifest tests pass without Skyrim; example pack includes entrance/exit/cap. |
+| **Evidence** | [`tools/dungeonform_gen/`](../../tools/dungeonform_gen/) · [`tests/`](../../tests/) · ADR 0003 |
+
 **Phase 0 exit:** All GP-0.* `done` — **met**.
 
 ---
@@ -99,10 +107,18 @@ Explicit pass/fail targets for Dungeonform. **This is the source of truth for pr
 | --- | --- |
 | **Status** | open |
 | **Depends on** | GP-1.3 |
-| **Acceptance** | ADR (0003+) deciding: keep `Undaunted` project name temporarily vs rename plugin/namespace now; recorded in `docs/decisions/`. |
+| **Acceptance** | ADR (0004+) deciding: keep `Undaunted` project name temporarily vs rename plugin/namespace now; recorded in `docs/decisions/`. |
 | **Evidence** | |
 
-**Phase 1 exit:** GP-1.1–1.4 `done`; GP-1.5 may be `deferred` with written rationale.
+### GP-1.6 — CK Data install / uninstall
+
+| | |
+| --- | --- |
+| **Status** | done |
+| **Acceptance** | `packaging/manifest.json` + `ck-install.ps1` / `ck-uninstall.ps1` with stamp-based uninstall; dry-run and roundtrip covered by pytest; CK dependency stack documented. |
+| **Evidence** | [`packaging/`](../../packaging/) · [`tools/ck-install.ps1`](../../tools/ck-install.ps1) · [`docs/guides/creation-kit-integration.md`](../guides/creation-kit-integration.md) · ADR 0003 |
+
+**Phase 1 exit:** GP-1.1–1.4 `done`; GP-1.5 may be `deferred` with written rationale. GP-1.6 is independent packaging readiness.
 
 ---
 

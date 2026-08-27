@@ -21,6 +21,7 @@ Each ADR is `NNNN-short-kebab-title.md` with:
 | --- | --- | --- |
 | [0001](0001-fork-mundusform.md) | Base Dungeonform on Mundusform | Accepted |
 | [0002](0002-tile-graph-generator.md) | Graph / WFC-style procedural layout | Accepted |
+| [0003](0003-offline-generator-and-ck-packaging.md) | Offline generator CI + Data-manifest CK packaging | Accepted |
 
 ## Process
 

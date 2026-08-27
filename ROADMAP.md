@@ -18,11 +18,12 @@ Dungeonform is past **scaffold** and entering **Mundusform ingest**.
 
 - [x] Stabilize repo scaffold (docs, schemas, examples, contribution templates)
 - [x] Management system with explicit goalposts
+- [x] Offline generator + pytest (**GP-0.6**)
+- [x] CK Data install/uninstall + deps docs (**GP-1.6**)
 - [ ] Vendor Mundusform under `vendor/` (**GP-1.1**)
 - [ ] Reproducible SKSE/VS build recipe (**GP-1.2**)
 - [ ] Capability inventory (**GP-1.3**)
-- [ ] Golden offline pipeline once (**GP-1.4**)
-- [ ] Provisional bake-vs-runtime decision (**OQ-3**)
+- [ ] Golden Mundusform offline pipeline once (**GP-1.4**)
 
 ## Later milestones
 
