@@ -18,6 +18,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Placeholder schemas for tile definitions and dungeon generation requests (`schemas/`).
 - Sample corridor/chamber tiles and a sample dungeon request under `examples/`.
 - Contributing guide, MIT license (Mundusform attribution retained), `.gitignore`, `VERSION` = `0.0.0-scaffold`.
+- Project management suite under `docs/management/`: STATUS, PLAN, GOALPOSTS (GP-0…GP-5 + stretch), TODO, BACKLOG, MILESTONES (M0–M6), RISKS, definition of done, checklists, and cadence.
 
 ### Planned
 

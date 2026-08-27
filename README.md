@@ -29,7 +29,8 @@ Upstream: **https://github.com/hefftv/Mundusform**
 | [`schemas/`](schemas/) | JSON (and related) schemas for tile/layout interchange |
 | [`examples/`](examples/) | Sample layouts and fixtures validated against schemas |
 | [`CHANGELOG.md`](CHANGELOG.md) | Release and Unreleased change log |
-| [`ROADMAP.md`](ROADMAP.md) | Public roadmap summary (detail in `docs/roadmap.md`) |
+| [`ROADMAP.md`](ROADMAP.md) | Public roadmap summary |
+| [`docs/management/`](docs/management/README.md) | **Goalposts, STATUS, PLAN, TODO, milestones** |
 | [`AGENTS.md`](AGENTS.md) | Guidance for AI coding agents |
 | [`notes/`](notes/) | Ephemeral scratch notes (not lasting docs) |
 | [`vendor/`](vendor/) | Future Mundusform source (submodule/subtree — not vendored yet) |

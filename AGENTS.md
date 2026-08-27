@@ -20,6 +20,18 @@ Dungeonform is a **scaffold / early-design** project for **fully procedural tile
 | `tools/` | Future scripts (schema validation, doc generation, etc.) |
 | `src/` / plugin trees | **Not present yet** — do not invent a full plugin tree unless explicitly tasked |
 
+## Project management (read first for task work)
+
+| Doc | Use |
+| --- | --- |
+| [`docs/management/STATUS.md`](docs/management/STATUS.md) | Current phase, milestone, blockers |
+| [`docs/management/GOALPOSTS.md`](docs/management/GOALPOSTS.md) | Pass/fail targets — source of truth for progress |
+| [`docs/management/TODO.md`](docs/management/TODO.md) | Active work |
+| [`docs/management/PLAN.md`](docs/management/PLAN.md) | Sequencing and decision gates |
+| [`docs/management/DEFINITION-OF-DONE.md`](docs/management/DEFINITION-OF-DONE.md) | Quality bar before claiming done |
+
+Prefer tasks that close an open **goalpost**. When finishing a goalpost-sized chunk, update STATUS, TODO, and GOALPOSTS evidence (see [`docs/management/CADENCE.md`](docs/management/CADENCE.md)).
+
 ## Rules for agents
 
 1. **Prefer extending Mundusform patterns** — when implementing or designing, align with Mundusform conventions rather than inventing parallel architectures. Document deliberate divergences.
@@ -29,6 +41,7 @@ Dungeonform is a **scaffold / early-design** project for **fully procedural tile
 5. **Do not invent SKSE APIs** — only reference SKSE, Papyrus, or engine APIs that are documented or verified. If unsure, mark as speculative and cite sources.
 6. **Mark speculative content** — label assumptions, unproven approaches, and forward-looking claims clearly (e.g. `> Speculative:` or a `Status: speculative` header).
 7. **Respect sibling ownership** — do not casually rewrite `LICENSE`, `CONTRIBUTING.md`, `VERSION`, `.gitignore`, or wholesale replace sister-owned trees (`docs/`, `research/`, `design/`, `schemas/`, `examples/`) unless asked.
+8. **Goalposts beat vibes** — do not mark phases/milestones complete without GOALPOSTS acceptance + evidence.
 
 ## Current phase
 

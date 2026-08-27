@@ -4,6 +4,16 @@ Thanks for helping build a Mundusform-based tool for fully procedural Skyrim til
 
 This repository is early: **documentation, schemas, and design come first**. There is no working Skyrim plugin in the scaffold. Please do not open PRs that claim a finished generator or ESP exporter unless the code actually does that.
 
+## Where work is tracked
+
+Before starting a non-trivial contribution, check:
+
+1. [`docs/management/STATUS.md`](docs/management/STATUS.md) — current phase / milestone  
+2. [`docs/management/TODO.md`](docs/management/TODO.md) — active tasks  
+3. [`docs/management/GOALPOSTS.md`](docs/management/GOALPOSTS.md) — pass/fail targets your work should advance  
+
+PRs should name the **goalpost** (`GP-x.y`) or backlog id (`BL-xx`) they serve. See also the PR checklist in [`docs/management/CHECKLISTS.md`](docs/management/CHECKLISTS.md) and [definition of done](docs/management/DEFINITION-OF-DONE.md).
+
 ## Ways to contribute
 
 ### Docs and design
