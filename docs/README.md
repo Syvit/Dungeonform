@@ -2,14 +2,15 @@
 
 Dungeonform is a Skyrim Special Edition / SKSE project aimed at **fully procedural tile-based dungeon generation**, building on concepts and code from [Mundusform](https://github.com/hefftv/Mundusform) (fork of [kaosnyrb/Mundusform](https://github.com/kaosnyrb/Mundusform)).
 
-This repo is in **scaffold / early design**: documentation, research notes, design drafts, and JSON schemas/examples. There is **no working SKSE plugin** here yet. Plugin code and datafiles are planned; see [roadmap.md](roadmap.md). Where behavior already exists in Mundusform, docs mark it as **inherited**. Where Dungeonform extends or redesigns it, docs mark it as **planned**.
+This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform)**: documentation, research, design drafts, schemas/examples, and a goalpost-driven management system are in place. There is **no working SKSE plugin** vendored yet. See [roadmap.md](roadmap.md) and [management/STATUS.md](management/STATUS.md). Where behavior already exists in Mundusform, docs mark it as **inherited**. Where Dungeonform extends or redesigns it, docs mark it as **planned**.
 
 ## Quick links
 
 | Doc | Purpose |
 | --- | --- |
 | [vision.md](vision.md) | Product vision and relationship to Mundusform / Undaunted / SkyMP |
-| [roadmap.md](roadmap.md) | Phased delivery plan |
+| [roadmap.md](roadmap.md) | Phased delivery plan (synced to goalposts) |
+| [management/](management/README.md) | **Goalposts, STATUS, PLAN, TODO, backlog, milestones** |
 | [architecture/overview.md](architecture/overview.md) | System components |
 | [architecture/pipeline.md](architecture/pipeline.md) | Seed → layout → tiles → navmesh → export/spawn |
 | [architecture/tile-model.md](architecture/tile-model.md) | Block / tile data model |
@@ -24,6 +25,7 @@ This repo is in **scaffold / early design**: documentation, research notes, desi
 
 | Path | Role |
 | --- | --- |
+| [`management/`](management/README.md) | Execution management: goalposts, TODO, plan, risks |
 | [`../design/`](../design/) | Generator / socket / pack design drafts |
 | [`../research/`](../research/) | Prior art, algorithms, constraints, experiments |
 | [`../schemas/`](../schemas/) | Machine-readable tile and request schemas |
@@ -47,9 +49,10 @@ This repo is in **scaffold / early design**: documentation, research notes, desi
 ## Suggested reading order
 
 1. [vision.md](vision.md) — why this project exists  
-2. [decisions/0001-fork-mundusform.md](decisions/0001-fork-mundusform.md) — why we base on Mundusform  
-3. [architecture/overview.md](architecture/overview.md) + [pipeline.md](architecture/pipeline.md)  
-4. [architecture/tile-model.md](architecture/tile-model.md) + [api/json-schema.md](api/json-schema.md)  
-5. [guides/block-authoring.md](guides/block-authoring.md)  
-6. [decisions/0002-tile-graph-generator.md](decisions/0002-tile-graph-generator.md) + [guides/procedural-generation.md](guides/procedural-generation.md)  
-7. [roadmap.md](roadmap.md) — what to build next  
+2. [management/STATUS.md](management/STATUS.md) + [management/GOALPOSTS.md](management/GOALPOSTS.md) — where we are and pass/fail targets  
+3. [decisions/0001-fork-mundusform.md](decisions/0001-fork-mundusform.md) — why we base on Mundusform  
+4. [architecture/overview.md](architecture/overview.md) + [pipeline.md](architecture/pipeline.md)  
+5. [architecture/tile-model.md](architecture/tile-model.md) + [api/json-schema.md](api/json-schema.md)  
+6. [guides/block-authoring.md](guides/block-authoring.md)  
+7. [decisions/0002-tile-graph-generator.md](decisions/0002-tile-graph-generator.md) + [guides/procedural-generation.md](guides/procedural-generation.md)  
+8. [management/TODO.md](management/TODO.md) / [roadmap.md](roadmap.md) — what to build next  
