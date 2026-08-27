@@ -1,0 +1,43 @@
+{
+  "name": "Dungeonform",
+  "version": "0.0.0-scaffold",
+  "stampFile": ".dungeonform-install.json",
+  "description": "Manifest of files installed into Skyrim Data or an MO2 mod folder for Creation Kit / SE.",
+  "entries": [
+    {
+      "id": "readme",
+      "source": "Dungeonform/README.md",
+      "dest": "Dungeonform/README.md",
+      "required": true,
+      "description": "Explains scaffold packaging; ESP/DLL arrive after Mundusform vendor."
+    },
+    {
+      "id": "settings-placeholder",
+      "source": "Mundusform/Settings.json",
+      "dest": "Mundusform/Settings.json",
+      "required": true,
+      "description": "Offline-friendly settings mirror for tooling dry-runs."
+    },
+    {
+      "id": "layout-sidecar-dir",
+      "source": "Dungeonform/layouts/.gitkeep",
+      "dest": "Dungeonform/layouts/.gitkeep",
+      "required": true,
+      "description": "Sidecar folder for offline layout JSON drops used in CK workflow dry-runs."
+    },
+    {
+      "id": "esp",
+      "source": "Mundusform.esp",
+      "dest": "Mundusform.esp",
+      "required": false,
+      "description": "Plugin ESP from Mundusform datafiles after vendor (GP-1.1)."
+    },
+    {
+      "id": "skse-plugin",
+      "source": "SKSE/Plugins/Mundusform.dll",
+      "dest": "SKSE/Plugins/Mundusform.dll",
+      "required": false,
+      "description": "SKSE plugin DLL — not present until built/vendored."
+    }
+  ]
+}
