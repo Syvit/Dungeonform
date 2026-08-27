@@ -9,7 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Offline seeded layout generator (`tools/dungeonform_gen`) with example entrance/corridor/chamber/junction/exit/cap pack.
+- Treat [CKPE (Nexus 71371)](https://www.nexusmods.com/skyrimspecialedition/mods/71371) as a **required** Creation Kit toolbench dependency; expand `check-deps.ps1` REQ/REC tiers and `DUNGEONFORM_CKPE_LOADER`.
+- Companion-tools survey (`docs/dependencies/companion-tools.md`): xEdit Edit Scripts, Mundusform/Undaunted Nexus, Engine Fixes, Champollion, FonixData, MO2 AppID notes.
+
 - Pytest suite: schema validation, generation determinism/reachability, CK manifest install/uninstall roundtrip; gated SKSE/CK integration stubs.
 - Creation Kit Data packaging (`packaging/`) with `ck-install.ps1` / `ck-uninstall.ps1` stamp-based uninstall.
 - Dependency stack docs + `tools/check-deps.ps1`; guides for testing and CK integration.

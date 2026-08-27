@@ -58,6 +58,9 @@ Size: **S** ≤1 day · **M** ~2–5 days · **L** week+ · **XL** multi-week
 | BL-41 | Issue labels (`goalpost`, `phase-N`, `research`) | P2 | S | |
 | BL-42 | Release checklist dry-run for `0.1.0` | P2 | S | [CHECKLISTS.md](CHECKLISTS.md) |
 | BL-43 | CODEOWNERS expand when collaborators join | P2 | S | |
+| BL-44 | Author `tools/xedit/` bake script from Mundusform `.pas` patterns | P1 | L | companion-tools · GP-1.4 |
+| BL-45 | Document Champollion pass over Mundusform `.pex` in GP-1.3 inventory | P1 | S | companion-tools |
+| BL-46 | MO2 executable presets snippet (CKPE + AppID 1946180) in getting-started | P2 | S | CKPE required |
 
 ---
 

@@ -15,6 +15,7 @@ Legend: `[P0]` critical path · `[P1]` important · `[P2]` nice · link goalpost
 - [ ] `[P0]` Update [`THIRD_PARTY.md`](../../THIRD_PARTY.md) with exact vendored ref/commit once added
 - [ ] `[P0]` **GP-1.2** Draft/verify build recipe in [`docs/guides/getting-started.md`](../guides/getting-started.md)
 - [ ] `[P0]` **GP-1.3** Create capability inventory doc (natives, JSON paths, tools) with paths into vendored tree
+- [ ] `[P1]` Install/verify **CKPE** (Nexus 71371) on toolbench; confirm `check-deps.ps1` shows REQ OK
 - [ ] `[P1]` Kick **EXP-001** socket compatibility notes (align with offline `sockets.py`)
 
 ---

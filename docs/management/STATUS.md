@@ -32,6 +32,7 @@
 - Pytest suite (schemas, determinism, CK manifest install/uninstall).
 - Creation Kit Data packaging + dependency docs + `check-deps.ps1`.
 - ADR 0003 (offline CI truth + manifest install).
+- **CKPE elevated to required toolbench dependency**; companion-tools survey (xEdit scripts, Undaunted, Engine Fixes, Champollion, etc.).
 
 ## What is next (pull from TODO)
 
