@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.junction.fourway-01",
+  "type": "junction",
+  "size": { "x": 2, "y": 2, "z": 1 },
+  "exits": [
+    { "dir": "N", "tags": ["stone-arch", "nordic"], "sizeClass": "M", "required": false },
+    { "dir": "E", "tags": ["stone-arch", "nordic"], "sizeClass": "M", "required": false },
+    { "dir": "S", "tags": ["stone-arch", "nordic"], "sizeClass": "M", "required": false },
+    { "dir": "W", "tags": ["stone-arch", "nordic"], "sizeClass": "M", "required": false }
+  ],
+  "tags": ["nordic", "junction", "example"],
+  "refs": { "staticMesh": "ExampleJunctionFourway01" },
+  "navmesh": {
+    "portals": [
+      { "dir": "N", "placeholder": true },
+      { "dir": "E", "placeholder": true },
+      { "dir": "S", "placeholder": true },
+      { "dir": "W", "placeholder": true }
+    ]
+  },
+  "description": "Four-way junction for branching layouts."
+}

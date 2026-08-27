@@ -7,6 +7,10 @@
   "additionalProperties": false,
   "required": ["seed", "size"],
   "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional JSON Schema URL for editor tooling."
+    },
     "seed": {
       "type": "integer",
       "description": "PRNG seed. Same seed + packs + request should yield the same layout."

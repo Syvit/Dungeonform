@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.exit.portal-01",
+  "type": "exit",
+  "size": { "x": 2, "y": 2, "z": 1 },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": ["nordic", "exit", "boss", "example"],
+  "refs": { "staticMesh": "ExampleExitPortal01" },
+  "navmesh": { "portals": [{ "dir": "S", "placeholder": true }] },
+  "description": "Pack exit / boss end; connects from south."
+}

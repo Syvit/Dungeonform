@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.cap.deadend-01",
+  "type": "cap",
+  "size": { "x": 1, "y": 1, "z": 1 },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": ["nordic", "cap", "example"],
+  "refs": { "staticMesh": "ExampleCapDeadend01" },
+  "navmesh": { "portals": [{ "dir": "S", "placeholder": true }] },
+  "description": "Dead-end cap for leftover frontier sockets."
+}

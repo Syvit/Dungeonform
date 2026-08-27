@@ -1,18 +1,20 @@
-# Tile examples
+# Example tiles
 
-Sample tile JSON aligned with [`schemas/tile.schema.json`](../../schemas/tile.schema.json). These are **illustrative** only — not shipped pack content and not tied to real Skyrim form IDs.
+Minimal **nordic example pack** for the offline generator and schema tests. Not real Creation Kit assets.
 
-## Files
+| File | Type | Role |
+| --- | --- | --- |
+| `sample-entrance.json` | entrance | Start tile |
+| `sample-corridor.json` | corridor | Straight connector |
+| `sample-chamber.json` | chamber | Room (`treasure-capable`) |
+| `sample-junction.json` | junction | Branching |
+| `sample-exit.json` | exit | End / boss (`boss` tag) |
+| `sample-cap.json` | cap | Dead-end closer |
 
-| File | Type | Notes |
-|------|------|--------|
-| [sample-corridor.json](sample-corridor.json) | `corridor` | Straight piece, N/S exits, size class `M` |
-| [sample-chamber.json](sample-chamber.json) | `chamber` | Small room with three exits and placeholder refs/navmesh |
+Generate:
 
-## Related
+```bash
+python -m dungeonform_gen --request examples/requests/sample-dungeon-request.json --pack examples/tiles --out out/layout.json --pretty
+```
 
-- Generation request example: [`../requests/sample-dungeon-request.json`](../requests/sample-dungeon-request.json)
-- Pack packaging notes: [`../../design/data/tile-pack-format.md`](../../design/data/tile-pack-format.md)
-- Socket matching: [`../../design/generator/socket-system.md`](../../design/generator/socket-system.md)
-
-When you add examples, keep `id` values unique within this folder and update this table.
+Run from repo root with `PYTHONPATH=tools` (see `docs/guides/testing.md`).

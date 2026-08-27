@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.entrance.gate-01",
+  "type": "entrance",
+  "size": { "x": 2, "y": 2, "z": 1 },
+  "exits": [
+    {
+      "dir": "N",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": ["nordic", "entrance", "example"],
+  "refs": { "staticMesh": "ExampleEntranceGate01" },
+  "navmesh": { "portals": [{ "dir": "N", "placeholder": true }] },
+  "description": "Pack entrance; single north socket."
+}

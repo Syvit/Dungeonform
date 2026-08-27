@@ -2,14 +2,10 @@
   "$schema": "../../schemas/dungeon-request.schema.json",
   "seed": 42,
   "size": {
-    "targetTiles": 24,
-    "minTiles": 16,
-    "maxTiles": 32,
-    "maxBounds": {
-      "x": 12,
-      "y": 12,
-      "z": 2
-    }
+    "targetTiles": 10,
+    "minTiles": 5,
+    "maxTiles": 16,
+    "maxBounds": { "x": 20, "y": 20, "z": 2 }
   },
   "theme": "nordic",
   "packs": ["example-nordic-pack"],
@@ -21,7 +17,7 @@
   "constraints": {
     "maxDeadEnds": 4,
     "maxBranchDepth": 8,
-    "allowVertical": true,
+    "allowVertical": false,
     "bannedTags": ["wip", "broken"],
     "requireConnectivity": true
   },
@@ -30,5 +26,5 @@
     "lootDensity": "low",
     "lightingDensity": "medium"
   },
-  "notes": "Sample request for docs and schema validation; no generator runs against this yet."
+  "notes": "Request sized for the offline example pack; used by pytest and CLI demos."
 }

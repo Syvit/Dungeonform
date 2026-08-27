@@ -7,6 +7,10 @@
   "additionalProperties": false,
   "required": ["id", "type", "size", "exits"],
   "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Optional JSON Schema URL for editor tooling."
+    },
     "id": {
       "type": "string",
       "minLength": 1,
