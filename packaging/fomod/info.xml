@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+  <Name>Dungeonform</Name>
+  <Author>Syvit / Dungeonform contributors</Author>
+  <Version MachineVersion="0.0.0">0.0.0-scaffold</Version>
+  <Description>
+    Fully procedural tile-based dungeon generation tooling for Skyrim Special Edition,
+    building on Mundusform. This package installs the Data payload for SE / Creation Kit workflows.
+    SKSE plugin and ESP ship when built; CKPE (Nexus 71371) must be installed separately for CK.
+  </Description>
+  <Website>https://github.com/Syvit/Dungeonform</Website>
+  <Groups>
+    <element>Modders Resources</element>
+    <element>Utilities</element>
+  </Groups>
+</fomod>

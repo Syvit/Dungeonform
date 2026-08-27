@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- FOMOD module config for Mod Organizer 2 / Vortex.
+     Paths are relative to the release zip root produced by tools/build-nexus-release.ps1 -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>Dungeonform</moduleName>
+  <installSteps order="Explicit">
+    <installStep name="Installation">
+      <optionalFileGroups order="Explicit">
+        <group name="Core" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="Dungeonform core (Data payload)">
+              <description>
+                Installs Dungeonform Data files (settings, layout sidecar, readme).
+                ESP and SKSE plugin are included only when present in the release build
+                (after Mundusform vendor / DLL build). Requires SKSE for in-game tools when the DLL ships.
+                Creation Kit Platform Extended (Nexus 71371) is required for CK navmesh polish — install separately beside CreationKit.exe.
+              </description>
+              <files>
+                <folder source="00 Core" destination="" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Required" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+        <group name="Optional extras" type="SelectAny">
+          <plugins order="Explicit">
+            <plugin name="Docs snapshot (offline generator notes)">
+              <description>
+                Optional copy of Nexus-facing docs under Data/Dungeonform/docs for in-mod reference.
+                Safe to skip if you only want game/Data files.
+              </description>
+              <files>
+                <folder source="10 Docs" destination="Dungeonform\docs" priority="0" />
+              </files>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+</config>
