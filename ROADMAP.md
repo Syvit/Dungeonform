@@ -20,6 +20,7 @@ Dungeonform is past **scaffold** and entering **Mundusform ingest**.
 - [x] Management system with explicit goalposts
 - [x] Offline generator + pytest (**GP-0.6**)
 - [x] CK Data install/uninstall + deps docs (**GP-1.6**)
+- [x] Nexus/FOMOD release builder (`build-nexus-release.ps1`)
 - [ ] Vendor Mundusform under `vendor/` (**GP-1.1**)
 - [ ] Reproducible SKSE/VS build recipe (**GP-1.2**)
 - [ ] Capability inventory (**GP-1.3**)

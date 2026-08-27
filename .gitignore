@@ -51,8 +51,9 @@ x86/
 
 # CMake / out-of-tree builds (if used later)
 cmake-build-*/
-out/
+dist/
 build/
+releases/
 
 # SKSE / native plugin common artifacts
 *.dll

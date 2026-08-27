@@ -61,6 +61,8 @@ Size: **S** ≤1 day · **M** ~2–5 days · **L** week+ · **XL** multi-week
 | BL-44 | Author `tools/xedit/` bake script from Mundusform `.pas` patterns | P1 | L | companion-tools · GP-1.4 |
 | BL-45 | Document Champollion pass over Mundusform `.pex` in GP-1.3 inventory | P1 | S | companion-tools |
 | BL-46 | MO2 executable presets snippet (CKPE + AppID 1946180) in getting-started | P2 | S | CKPE required |
+| BL-47 | Nexus page soft-requirements + first scaffold upload dry-run | P1 | S | packaging/nexus |
+| BL-48 | Optional FOMOD header.png asset for installer UI | P2 | S | packaging/fomod/images |
 
 ---
 

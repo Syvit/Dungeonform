@@ -31,7 +31,7 @@ Upstream: **https://github.com/hefftv/Mundusform**
 | [`CHANGELOG.md`](CHANGELOG.md) | Release and Unreleased change log |
 | [`ROADMAP.md`](ROADMAP.md) | Public roadmap summary |
 | [`docs/management/`](docs/management/README.md) | **Goalposts, STATUS, PLAN, TODO, milestones** |
-| [`packaging/`](packaging/ck-data/README.md) | Creation Kit / Data install payload |
+| [`packaging/`](packaging/ck-data/README.md) | Creation Kit / Data install payload + Nexus FOMOD |
 | [`tests/`](docs/guides/testing.md) | Pytest suite (offline gen + packaging) |
 | [`AGENTS.md`](AGENTS.md) | Guidance for AI coding agents |
 | [`notes/`](notes/) | Ephemeral scratch notes (not lasting docs) |
