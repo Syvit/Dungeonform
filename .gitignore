@@ -74,6 +74,9 @@ __pycache__/
 venv/
 .env
 .env.*
+.pytest_cache/
+.coverage
+htmlcov/
 
 # Node (optional future tooling)
 node_modules/
