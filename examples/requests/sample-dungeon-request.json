@@ -1,0 +1,34 @@
+{
+  "$schema": "../../schemas/dungeon-request.schema.json",
+  "seed": 42,
+  "size": {
+    "targetTiles": 24,
+    "minTiles": 16,
+    "maxTiles": 32,
+    "maxBounds": {
+      "x": 12,
+      "y": 12,
+      "z": 2
+    }
+  },
+  "theme": "nordic",
+  "packs": ["example-nordic-pack"],
+  "requiredRooms": [
+    { "tag": "entrance", "count": 1 },
+    { "tag": "boss", "count": 1 },
+    { "tag": "treasure-capable", "count": 1 }
+  ],
+  "constraints": {
+    "maxDeadEnds": 4,
+    "maxBranchDepth": 8,
+    "allowVertical": true,
+    "bannedTags": ["wip", "broken"],
+    "requireConnectivity": true
+  },
+  "content": {
+    "encounterDensity": "medium",
+    "lootDensity": "low",
+    "lightingDensity": "medium"
+  },
+  "notes": "Sample request for docs and schema validation; no generator runs against this yet."
+}

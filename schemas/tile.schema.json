@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Syvit/Dungeonform/schemas/tile.schema.json",
+  "title": "DungeonformTile",
+  "description": "Draft schema for a single procedural dungeon tile definition. Placeholders for refs and navmesh are intentional.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "type", "size", "exits"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable tile id unique within its pack.",
+      "examples": ["nordic.corridor.straight-01"]
+    },
+    "type": {
+      "type": "string",
+      "description": "Coarse tile role for filtering and grammar-like rules.",
+      "enum": [
+        "corridor",
+        "chamber",
+        "junction",
+        "stair",
+        "cap",
+        "entrance",
+        "exit",
+        "special"
+      ]
+    },
+    "size": {
+      "type": "object",
+      "description": "Footprint in abstract grid units (pack-defined scale).",
+      "additionalProperties": false,
+      "required": ["x", "y"],
+      "properties": {
+        "x": { "type": "integer", "minimum": 1 },
+        "y": { "type": "integer", "minimum": 1 },
+        "z": {
+          "type": "integer",
+          "minimum": 1,
+          "default": 1,
+          "description": "Vertical footprint; omit or 1 for single-level tiles."
+        }
+      }
+    },
+    "exits": {
+      "type": "array",
+      "description": "Socket / exit definitions used for adjacency matching.",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["dir"],
+        "properties": {
+          "dir": {
+            "type": "string",
+            "enum": ["N", "E", "S", "W", "Up", "Down"]
+          },
+          "tags": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "uniqueItems": true,
+            "default": []
+          },
+          "sizeClass": {
+            "type": "string",
+            "enum": ["S", "M", "L", "XL"],
+            "default": "M"
+          },
+          "required": {
+            "type": "boolean",
+            "default": false,
+            "description": "If true, this exit must be connected before generation succeeds."
+          }
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "description": "Theme and gameplay tags for request filtering.",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true,
+      "default": []
+    },
+    "refs": {
+      "type": "object",
+      "description": "Placeholder for logical form / mesh / marker references. Structure TBD.",
+      "default": {},
+      "additionalProperties": true
+    },
+    "navmesh": {
+      "type": "object",
+      "description": "Placeholder for per-tile navmesh / portal data. Structure TBD.",
+      "default": {},
+      "additionalProperties": true
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional human-readable notes for authors."
+    }
+  }
+}

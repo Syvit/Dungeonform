@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.chamber.small-01",
+  "type": "chamber",
+  "size": {
+    "x": 3,
+    "y": 3,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "N",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": false
+    },
+    {
+      "dir": "E",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": false
+    },
+    {
+      "dir": "W",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": false
+    }
+  ],
+  "tags": ["nordic", "chamber", "treasure-capable", "example"],
+  "refs": {
+    "staticMesh": "ExampleChamberSmall01",
+    "spawnAnchors": ["center", "alcove-east"],
+    "lootAnchors": ["chest-niche"]
+  },
+  "navmesh": {
+    "portals": [
+      { "dir": "N", "placeholder": true },
+      { "dir": "E", "placeholder": true },
+      { "dir": "W", "placeholder": true }
+    ],
+    "preferredPaths": []
+  },
+  "description": "Sample chamber with three exits; refs and navmesh are placeholders."
+}

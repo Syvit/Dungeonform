@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Syvit/Dungeonform/schemas/dungeon-request.schema.json",
+  "title": "DungeonformDungeonRequest",
+  "description": "Draft schema for a procedural dungeon generation request.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["seed", "size"],
+  "properties": {
+    "seed": {
+      "type": "integer",
+      "description": "PRNG seed. Same seed + packs + request should yield the same layout."
+    },
+    "size": {
+      "type": "object",
+      "description": "Layout budget in tile placements or grid bounds (generator-defined interpretation).",
+      "additionalProperties": false,
+      "required": ["targetTiles"],
+      "properties": {
+        "targetTiles": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Preferred number of placed tiles."
+        },
+        "minTiles": { "type": "integer", "minimum": 1 },
+        "maxTiles": { "type": "integer", "minimum": 1 },
+        "maxBounds": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "x": { "type": "integer", "minimum": 1 },
+            "y": { "type": "integer", "minimum": 1 },
+            "z": { "type": "integer", "minimum": 1 }
+          }
+        }
+      }
+    },
+    "theme": {
+      "type": "string",
+      "description": "Primary theme tag used to filter pack tiles.",
+      "examples": ["nordic", "dwemer", "cave"]
+    },
+    "packs": {
+      "type": "array",
+      "description": "Tile pack ids to load.",
+      "items": { "type": "string", "minLength": 1 },
+      "uniqueItems": true
+    },
+    "requiredRooms": {
+      "type": "array",
+      "description": "Rooms that must appear in the finished layout.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["tag"],
+        "properties": {
+          "tag": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Tile tag that must be present (e.g. boss, treasure, entrance)."
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1,
+            "default": 1
+          }
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "description": "Hard or soft limits applied during search.",
+      "additionalProperties": false,
+      "properties": {
+        "maxDeadEnds": { "type": "integer", "minimum": 0 },
+        "maxBranchDepth": { "type": "integer", "minimum": 1 },
+        "allowVertical": { "type": "boolean", "default": true },
+        "bannedTags": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true
+        },
+        "requireConnectivity": {
+          "type": "boolean",
+          "default": true,
+          "description": "All tiles reachable from the entrance."
+        }
+      }
+    },
+    "content": {
+      "type": "object",
+      "description": "Planned content-density hooks; ignored until content passes exist.",
+      "additionalProperties": false,
+      "properties": {
+        "encounterDensity": {
+          "type": "string",
+          "enum": ["none", "low", "medium", "high"]
+        },
+        "lootDensity": {
+          "type": "string",
+          "enum": ["none", "low", "medium", "high"]
+        },
+        "lightingDensity": {
+          "type": "string",
+          "enum": ["none", "low", "medium", "high"]
+        }
+      }
+    },
+    "notes": {
+      "type": "string",
+      "description": "Optional free-form author notes."
+    }
+  }
+}

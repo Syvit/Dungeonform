@@ -1,0 +1,36 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "example.corridor.straight-01",
+  "type": "corridor",
+  "size": {
+    "x": 2,
+    "y": 1,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "N",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": true
+    },
+    {
+      "dir": "S",
+      "tags": ["stone-arch", "nordic"],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": ["nordic", "corridor", "example"],
+  "refs": {
+    "staticMesh": "ExampleCorridorStraight01",
+    "doorMarkers": []
+  },
+  "navmesh": {
+    "portals": [
+      { "dir": "N", "placeholder": true },
+      { "dir": "S", "placeholder": true }
+    ]
+  },
+  "description": "Sample straight corridor for schema and docs; not a real CK asset."
+}
