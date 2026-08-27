@@ -9,9 +9,15 @@ This repo ([Dungeonform](https://github.com/Syvit/Dungeonform)) is in **Phase 0 
 | Git | Clone Dungeonform + Mundusform reference |
 | Visual Studio | Mundusform uses `.sln` / SKSE C++ projects (**exact VS year TBD on ingest**) |
 | SKSE64 matching your SE/AE runtime | Mundusform historically targeted SE-era SKSE; **verify** against the fork you build |
-| Skyrim Special Edition (+ Creation Kit) | Runtime testing + navmesh polish |
+| Skyrim Special Edition + Creation Kit (Steam **1946180**) | Runtime testing + navmesh polish |
+| **[CKPE](https://www.nexusmods.com/skyrimspecialedition/mods/71371)** | **Required** for CK sessions — extract next to `CreationKit.exe` |
+| VC++ 2022 x64 redistributable | Required by CKPE |
 | SSEEdit | Apply generated `.pas` scripts |
+| MO2 (recommended) | Data isolation; CK AppID override `1946180` |
 | Papyrus compiler | When editing scripts under `datafiles` |
+| Python 3.10+ | Offline generator + pytest |
+
+Companion survey: [companion-tools.md](../dependencies/companion-tools.md). Probe: `.\tools\check-deps.ps1`.
 
 > Build steps below are **placeholders**. Do not treat them as verified CI for Dungeonform until Phase 1 records a working recipe.
 

@@ -26,7 +26,15 @@ Annotated links for Dungeonform research. Prefer primary sources. Dates accessed
 | [SKSE](https://skse.silverlock.org/) | Script Extender required for Mundusform-style plugins |
 | [SSEEdit / xEdit](https://www.nexusmods.com/skyrimspecialedition/mods/164) | Target for Mundusform Pascal export scripts |
 | [xEdit GitHub](https://github.com/TES5Edit/TES5Edit) | Upstream editor/scripting evolution — watch for API drift |
-| Creation Kit (Bethesda Launcher / Steam) | Final navmesh/lighting authoring; post-import finalize |
+| [xEdit scripting functions](https://tes5edit.github.io/docs/13-Scripting-Functions.html) | API for future JSON→ESP bake scripts |
+| [CKPE Nexus 71371](https://www.nexusmods.com/skyrimspecialedition/mods/71371) | **Required** CK patch platform (navmesh/stability); successor to SSE CK Fixes |
+| [CKPE GitHub + FAQ](https://github.com/Perchik71/Creation-Kit-Platform-Extended) | Install next to CreationKit.exe; MO2 AppID 1946180 |
+| [SSE CK Fixes (archived)](https://www.nexusmods.com/skyrimspecialedition/mods/20061) | Historical predecessor; prefer CKPE |
+| [Miscellaneous xEdit scripts](https://www.nexusmods.com/skyrimspecialedition/mods/56052) | FormID / worldspace helpers |
+| [FonixData lip-sync](https://www.nexusmods.com/skyrimspecialedition/mods/40971) | Situational CK voice authoring |
+| [Undaunted Nexus](https://www.nexusmods.com/skyrimspecialedition/mods/35532) | Host/consumer reference for rift-style cells |
+| Creation Kit (Steam AppID 1946180) | Final navmesh/lighting authoring; post-import finalize |
+| [Dungeonform companion survey](../docs/dependencies/companion-tools.md) | Curated unblock list for this project |
 
 ---
 

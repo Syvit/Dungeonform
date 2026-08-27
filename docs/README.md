@@ -17,7 +17,8 @@ This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform
 | [guides/getting-started.md](guides/getting-started.md) | Clone reference, build placeholders |
 | [guides/testing.md](guides/testing.md) | Pytest, offline generate, env vars |
 | [guides/creation-kit-integration.md](guides/creation-kit-integration.md) | CK/Data install, bake pipeline |
-| [dependencies/creation-kit-stack.md](dependencies/creation-kit-stack.md) | SE/CK/SKSE/SSEEdit dependencies |
+| [dependencies/creation-kit-stack.md](dependencies/creation-kit-stack.md) | SE/CK/**CKPE**/SSEEdit dependencies (CKPE required) |
+| [dependencies/companion-tools.md](dependencies/companion-tools.md) | Companion mods/scripts that unblock bake→CK |
 | [guides/block-authoring.md](guides/block-authoring.md) | Authoring tiles (expanded MundusBlockGuide) |
 | [guides/procedural-generation.md](guides/procedural-generation.md) | How the generator is intended to work |
 | [api/papyrus.md](api/papyrus.md) | Planned Papyrus API |

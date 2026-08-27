@@ -46,14 +46,22 @@ Until Mundusform is vendored ([GP-1.1](../management/GOALPOSTS.md)), optional ES
 
 ## CK configuration
 
-In `CreationKit.ini` (or CKPE equivalent):
+In `CreationKit.ini` (or CKPE-managed settings):
 
 ```ini
 [General]
 bAllowMultipleMasterLoads=1
 ```
 
-Use [CKPE](https://github.com/Perchik71/Creation-Kit-Platform-Extended) / SSE Creation Kit Fixes for stability. CK only reads the game **Data** tree (MO2 must VFS-map correctly; see CKPE FAQ).
+### CKPE (required)
+
+Install **[Creation Kit Platform Extended](https://www.nexusmods.com/skyrimspecialedition/mods/71371)** into the **game root** (same folder as `CreationKit.exe`). Launch via `ckpe_loader.exe`. This is separate from `ck-install.ps1` (Data payload only).
+
+**MO2:** edit the CK/CKPE executable → enable **Overwrite Steam AppID** → `1946180`.
+
+Full stack + companions: [`docs/dependencies/creation-kit-stack.md`](../dependencies/creation-kit-stack.md), [`companion-tools.md`](../dependencies/companion-tools.md).
+
+CK only reads the game **Data** tree (MO2 must VFS-map correctly; keep paths short — [CKPE FAQ](https://github.com/Perchik71/Creation-Kit-Platform-Extended/wiki/CKPE-FAQ)).
 
 ## Related
 
