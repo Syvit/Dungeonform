@@ -1,0 +1,62 @@
+# Creation Kit integration
+
+Dungeonform (and Mundusform) do **not** generate dungeons inside the Creation Kit. CK loads the plugin ESP and is used to **polish navmesh** after an SSEEdit bake. Runtime/offline generation is separate.
+
+```mermaid
+flowchart LR
+  Offline["Offline gen / SKSE"] --> Pas["SSEEdit .pas or layout"]
+  Pas --> ESP["ESP in Data"]
+  ESP --> CK["Creation Kit"]
+  CK --> Nav["Navmesh touch-save"]
+```
+
+## Seamless install / uninstall
+
+Prefer an **MO2 mod folder** as `-Target` so game `Data` stays clean.
+
+```powershell
+# Dry-run
+.\tools\ck-install.ps1 -Target "C:\MO2\mods\Dungeonform" -DryRun
+
+# Install
+.\tools\ck-install.ps1 -Target "C:\MO2\mods\Dungeonform"
+
+# Uninstall (stamp-based; only removes listed files)
+.\tools\ck-uninstall.ps1 -Target "C:\MO2\mods\Dungeonform"
+```
+
+Or point `-Target` at `...\Skyrim Special Edition\Data`.
+
+Stamp file: `.dungeonform-install.json` in the target root. Uninstall **refuses** to run without it (will not wipe arbitrary Data).
+
+Manifest: [`packaging/manifest.json`](../../packaging/manifest.json). Payload: [`packaging/ck-data/`](../../packaging/ck-data/).
+
+Until Mundusform is vendored ([GP-1.1](../management/GOALPOSTS.md)), optional ESP/DLL entries are skipped; required fixtures (README, Settings.json, layouts folder) still install.
+
+## Authoring workflow (target)
+
+1. **Check deps** — `.\tools\check-deps.ps1` ([dependency stack](../dependencies/creation-kit-stack.md)).
+2. **Install** payload for CK/SE.
+3. **Generate**
+   - Offline: `python -m dungeonform_gen ...` → drop JSON under `Dungeonform/layouts/` (sidecar; not yet auto-imported to ESP).
+   - In-game (after vendor): Mundusform pillar → Capture → `UndauntedRift.pas`.
+4. **SSEEdit** — apply `.pas` to a cell; save ESP.
+5. **Creation Kit** — enable multi-master; load ESP; small navmesh edit; save; optimize.
+6. **Uninstall** when finished testing, or leave MO2 mod disabled.
+
+## CK configuration
+
+In `CreationKit.ini` (or CKPE equivalent):
+
+```ini
+[General]
+bAllowMultipleMasterLoads=1
+```
+
+Use [CKPE](https://github.com/Perchik71/Creation-Kit-Platform-Extended) / SSE Creation Kit Fixes for stability. CK only reads the game **Data** tree (MO2 must VFS-map correctly; see CKPE FAQ).
+
+## Related
+
+- [testing.md](testing.md)
+- [creation-kit-stack.md](../dependencies/creation-kit-stack.md)
+- [getting-started.md](getting-started.md)
