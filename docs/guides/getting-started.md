@@ -19,6 +19,8 @@ This repo ([Dungeonform](https://github.com/Syvit/Dungeonform)) is in **Phase 0 
 
 Companion survey: [companion-tools.md](../dependencies/companion-tools.md). Probe: `.\tools\check-deps.ps1`.
 
+End-user install (Nexus FOMOD, CKPE, verify): [installation.md](installation.md).
+
 > Build steps below are **placeholders**. Do not treat them as verified CI for Dungeonform until Phase 1 records a working recipe.
 
 ## 1. Clone Dungeonform

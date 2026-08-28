@@ -12,6 +12,8 @@ How to cut a player/modder-facing zip for [Nexus Mods](https://www.nexusmods.com
 
 Produces `dist/nexus/Dungeonform-<version>.zip` with FOMOD (`fomod/`) + `00 Core` Data payload.
 
+End-user install steps: [`installation.md`](installation.md).
+
 Details: [`packaging/nexus/README.md`](../../packaging/nexus/README.md).
 
 ## Upload

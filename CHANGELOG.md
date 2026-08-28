@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Install guide ([`docs/guides/installation.md`](docs/guides/installation.md)): Nexus FOMOD, CKPE, `ck-install.ps1`, verify, uninstall, troubleshooting.
 - Treat [CKPE (Nexus 71371)](https://www.nexusmods.com/skyrimspecialedition/mods/71371) as a **required** Creation Kit toolbench dependency; expand `check-deps.ps1` REQ/REC tiers and `DUNGEONFORM_CKPE_LOADER`.
 - Companion-tools survey (`docs/dependencies/companion-tools.md`): xEdit Edit Scripts, Mundusform/Undaunted Nexus, Engine Fixes, Champollion, FonixData, MO2 AppID notes.
 - Nexus/FOMOD packaging: `packaging/fomod`, `packaging/nexus`, `tools/build-nexus-release.ps1`, and `docs/guides/nexus-publishing.md` for MO2/Vortex zip uploads.

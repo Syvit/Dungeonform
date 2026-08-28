@@ -31,3 +31,4 @@ See [`manifest.json`](manifest.json) for the authoritative file list.
 - Nexus description + upload notes: [`nexus/`](nexus/)
 - Build zip: `.\tools\build-nexus-release.ps1` → `dist/nexus/Dungeonform-<version>.zip`
 - Guide: [`docs/guides/nexus-publishing.md`](../docs/guides/nexus-publishing.md)
+- Install guide: [`docs/guides/installation.md`](../docs/guides/installation.md)

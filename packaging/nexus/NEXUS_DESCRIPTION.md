@@ -36,10 +36,14 @@ Upstream inspiration: [Mundusform](https://www.nexusmods.com/skyrimspecialeditio
 
 ## Installation
 
-1. Install with MO2/Vortex (FOMOD) **or** extract `00 Core` contents into a mod folder / `Data`.
-2. Install **CKPE** separately into the game root.
-3. Enable the mod; launch SE via SKSE when the plugin DLL is present.
-4. For offline layout experiments, see the GitHub repo `tools/dungeonform_gen` and docs.
+Full guide: **[docs/guides/installation.md](../../docs/guides/installation.md)**
+
+Short version:
+
+1. Install the mod with MO2 or Vortex (FOMOD), or drop the `00 Core` files into a mod folder.
+2. Install **CKPE** separately — it goes in your game folder, not inside this mod.
+3. Enable the mod. When the SKSE plugin is included, launch Skyrim through SKSE.
+4. For layout experiments without the game, use the offline tool in the GitHub repo (`tools/dungeonform_gen`).
 
 ## Uninstall
 

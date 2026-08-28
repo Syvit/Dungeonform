@@ -15,6 +15,7 @@ This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform
 | [architecture/pipeline.md](architecture/pipeline.md) | Seed → layout → tiles → navmesh → export/spawn |
 | [architecture/tile-model.md](architecture/tile-model.md) | Block / tile data model |
 | [guides/getting-started.md](guides/getting-started.md) | Clone reference, build placeholders |
+| [guides/installation.md](guides/installation.md) | **Install guide** — MO2, CKPE, verify, uninstall |
 | [guides/testing.md](guides/testing.md) | Pytest, offline generate, env vars |
 | [guides/creation-kit-integration.md](guides/creation-kit-integration.md) | CK/Data install, bake pipeline |
 | [guides/nexus-publishing.md](guides/nexus-publishing.md) | FOMOD zip + Nexus upload steps |
@@ -55,9 +56,10 @@ This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform
 
 1. [vision.md](vision.md) — why this project exists  
 2. [management/STATUS.md](management/STATUS.md) + [management/GOALPOSTS.md](management/GOALPOSTS.md) — where we are and pass/fail targets  
-3. [decisions/0001-fork-mundusform.md](decisions/0001-fork-mundusform.md) — why we base on Mundusform  
-4. [architecture/overview.md](architecture/overview.md) + [pipeline.md](architecture/pipeline.md)  
-5. [architecture/tile-model.md](architecture/tile-model.md) + [api/json-schema.md](api/json-schema.md)  
-6. [guides/block-authoring.md](guides/block-authoring.md)  
-7. [decisions/0002-tile-graph-generator.md](decisions/0002-tile-graph-generator.md) + [guides/procedural-generation.md](guides/procedural-generation.md)  
-8. [management/TODO.md](management/TODO.md) / [roadmap.md](roadmap.md) — what to build next  
+3. [guides/installation.md](guides/installation.md) — install Dungeonform + CKPE  
+4. [decisions/0001-fork-mundusform.md](decisions/0001-fork-mundusform.md) — why we base on Mundusform  
+5. [architecture/overview.md](architecture/overview.md) + [pipeline.md](architecture/pipeline.md)  
+6. [architecture/tile-model.md](architecture/tile-model.md) + [api/json-schema.md](api/json-schema.md)  
+7. [guides/block-authoring.md](guides/block-authoring.md)  
+8. [decisions/0002-tile-graph-generator.md](decisions/0002-tile-graph-generator.md) + [guides/procedural-generation.md](guides/procedural-generation.md)  
+9. [management/TODO.md](management/TODO.md) / [roadmap.md](roadmap.md) — what to build next  

@@ -12,6 +12,8 @@ flowchart LR
 
 ## Seamless install / uninstall
 
+Full step-by-step: **[installation.md](installation.md)** (Nexus FOMOD, CKPE, verify, uninstall).
+
 Prefer an **MO2 mod folder** as `-Target` so game `Data` stays clean.
 
 ```powershell
