@@ -1,48 +1,47 @@
 # Status
 
 **Last updated:** 2026-12-12  
-**Current phase:** **Phase 1 (Ingest Mundusform)** — GP-1.1 done  
-**Current milestone:** next [M1 Buildable Mundusform base](MILESTONES.md#m1--buildable-mundusform-base)  
-**Active goalpost focus:** **GP-1.2** Documented build · **GP-1.3** Inventory · **GP-1.4** Golden bake pipeline
+**Current phase:** **Phase 1 (Ingest Mundusform)** — GP-1.1–1.3 done; GP-1.4 in progress  
+**Current milestone:** [M1 Buildable Mundusform base](MILESTONES.md#m1--buildable-mundusform-base)  
+**Active goalpost focus:** **GP-1.4** one recorded in-game bake · batch authoring · GP-1.5 rename ADR
 
 ## Snapshot
 
 | Field | Value |
 | --- | --- |
-| Product | Seeded CK authoring helper → **baked variety** packaging (limited runtime); Mundusform-based ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)) |
-| Repo state | Mundusform **submodule** at `vendor/Mundusform`; offline gen + pytest + CK packaging; SKSE build not yet verified |
+| Product | Seeded CK authoring helper → **baked variety** ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)) |
+| Repo state | Mundusform submodule; build recipe + capability inventory; offline batch layouts; in-game bake pending local SE run |
 | Version | `0.0.0-scaffold` ([VERSION](../../VERSION)) |
 | Upstream | [hefftv/Mundusform](https://github.com/hefftv/Mundusform) @ `4f7b2fb` |
-| Blockers | Need verified Windows/VS/SKSE build recipe (GP-1.2) |
+| Blockers | Agent host lacks VS C++/v142 (use prebuilt 1.5.97 DLL); GP-1.4 needs one human Path A run |
 
 ## Progress by phase
 
 | Phase | Name | Status | Goalposts |
 | --- | --- | --- | --- |
 | 0 | Scaffold | **Done** | GP-0.* incl. GP-0.6 |
-| 1 | Ingest Mundusform | **In progress** | GP-1.1 + GP-1.6 done; GP-1.2–1.5 open |
+| 1 | Ingest Mundusform | **In progress** | GP-1.1–1.3 + 1.6 done; GP-1.4 in_progress; GP-1.5 open |
 | 2 | Generator core | Partial offline preview | Port `dungeonform_gen` → SKSE later |
 | 3 | Navmesh hardening | Not started | GP-3.* |
-| 4 | Runtime / SkyMP readiness | Not started | GP-4.* |
-| 5 | Author tooling | Partial (pytest schema) | GP-5.1 early slice |
+| 4 | Runtime / SkyMP readiness | Deferred for player path | Light variance only (ADR 0005) |
+| 5 | Author tooling | Batch offline layouts | GP-5.* |
 
 ## What just landed
 
-- **GP-1.1** Mundusform submodule `vendor/Mundusform` @ `4f7b2fb`.
-- ADR 0004 (Blocks/ tile install) + ADR 0005 (CK authoring helper + baked variety).
-- Packaging stub `Mundusform/Blocks/README.md`.
-- Earlier: offline generator, pytest, CK packaging, CKPE required, Nexus FOMOD.
+- GP-1.2 [`mundusform-build.md`](../guides/mundusform-build.md)  
+- GP-1.3 [`mundusform-capability-inventory.md`](../architecture/mundusform-capability-inventory.md)  
+- GP-1.4 docs + `tools/batch_generate_layouts.py`  
+- Earlier: submodule, ADR 0004/0005, packaging Blocks README  
 
 ## What is next (pull from TODO)
 
-1. Record a verified Windows/VS/SKSE build recipe (GP-1.2).
-2. Inventory natives, JSON paths, and toolbench flows (GP-1.3).
-3. Golden bake pipeline: generate → `.pas` → SSEEdit → CKPE polish (GP-1.4).
-4. Batch seed authoring helper for 100s of baked cells (post GP-1.4).
+1. Complete one in-game Path A bake; log under `research/experiments/` → close GP-1.4.  
+2. GP-1.5 rename/packaging ADR.  
+3. Automate SSEEdit apply / multi-seed ESP loop for “100s of dungeons”.  
 
 ## Risks to watch
 
-See [RISKS.md](RISKS.md). Top: build-environment fragility (R1), navmesh quality (R2), offline↔SKSE parity drift (new).
+See [RISKS.md](RISKS.md). Top: build-environment fragility (R1), navmesh quality (R2), AE vs 1.5.97 prebuilt DLL.
 
 ## How to refresh this file
 

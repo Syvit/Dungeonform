@@ -1,6 +1,8 @@
 # Papyrus API (planned)
 
-Status: **planned Dungeonform surface**. Mundusform already exposes natives used by its toolbench / rift flow (including `BuildRift` on the C++ side). Until Phase 1–2 land, treat names below as the **design target**, not as scripts that exist in this repository.
+Status: **planned Dungeonform surface**. Inherited Mundusform natives (what ships today in the submodule) are inventoried in [mundusform-capability-inventory.md](../architecture/mundusform-capability-inventory.md) — script `Mundusform_SystemScript` with `InitSystem`, `SpawnRift`, `CaptureArea`, etc.
+
+Names below are the **Dungeonform design target** for a future dedicated API (seed/profile/`BuildDungeon`), not a second parallel toolbench.
 
 ## Design goals
 

@@ -78,28 +78,28 @@ Explicit pass/fail targets for Dungeonform. **This is the source of truth for pr
 
 | | |
 | --- | --- |
-| **Status** | open |
+| **Status** | done |
 | **Depends on** | GP-1.1 |
 | **Acceptance** | [`docs/guides/getting-started.md`](../guides/getting-started.md) lists exact VS version, SKSE version, solution to open, and build configs that produce a DLL on a clean machine (or documents known gaps honestly). |
-| **Evidence** | |
+| **Evidence** | [`mundusform-build.md`](../guides/mundusform-build.md): VS2019/`v142`, `Mundusform.sln` Release\|x64, prebuilt 1.5.97 DLL; MSBuild 18 without C++ recorded as gap |
 
 ### GP-1.3 — Capability inventory
 
 | | |
 | --- | --- |
-| **Status** | open |
+| **Status** | done |
 | **Depends on** | GP-1.1 |
 | **Acceptance** | Written inventory of Papyrus natives, JSON block load paths, rift/build entrypoints, navmesh tool, snapshot tool, SSEEdit export path — with file paths into vendored tree. |
-| **Evidence** | Path to inventory doc (create under `docs/` or `research/prior-art/`) |
+| **Evidence** | [`mundusform-capability-inventory.md`](../architecture/mundusform-capability-inventory.md) |
 
 ### GP-1.4 — Golden offline pipeline
 
 | | |
 | --- | --- |
-| **Status** | open |
+| **Status** | in_progress |
 | **Depends on** | GP-1.2 |
 | **Acceptance** | Documented steps: generate rift-style layout → capture/export `.pas` (or equivalent) → apply in SSEEdit → load in SE. At least one successful run recorded (notes + screenshots optional). |
-| **Evidence** | |
+| **Evidence** | Docs: [`golden-bake-pipeline.md`](../guides/golden-bake-pipeline.md) + offline batch `tools/batch_generate_layouts.py`. **Pending:** one recorded in-game Path A success under `research/experiments/`. |
 
 ### GP-1.5 — Dungeonform rename / packaging decision
 

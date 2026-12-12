@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- GP-1.2 build recipe ([`docs/guides/mundusform-build.md`](docs/guides/mundusform-build.md)): VS2019/`v142`, prebuilt 1.5.97 DLL, MSBuild gap notes.
+- GP-1.3 capability inventory ([`docs/architecture/mundusform-capability-inventory.md`](docs/architecture/mundusform-capability-inventory.md)).
+- Golden bake guide + offline batch layouts (`docs/guides/golden-bake-pipeline.md`, `tools/batch_generate_layouts.py`) for ADR 0005 authoring helper.
 - ADR 0005: CK authoring helper + baked variety (seeded batch bake; limited runtime enemy/loot variance).
 - ADR 0004: Mundusform `Blocks/` as runtime tile install path; draft object schema stays offline-only until converter.
 - Vendored [Mundusform](https://github.com/hefftv/Mundusform) as submodule `vendor/Mundusform` @ `4f7b2fb` (GP-1.1); packaging `Mundusform/Blocks/README.md`.

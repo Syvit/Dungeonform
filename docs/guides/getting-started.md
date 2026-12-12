@@ -21,7 +21,7 @@ Companion survey: [companion-tools.md](../dependencies/companion-tools.md). Prob
 
 End-user install (Nexus FOMOD, CKPE, verify): [installation.md](installation.md).
 
-> Build steps below are **placeholders**. Do not treat them as verified CI for Dungeonform until Phase 1 records a working recipe.
+> Full build recipe (toolset, solution, prebuilt DLL, known gaps): **[mundusform-build.md](mundusform-build.md)**.
 
 ## 1. Clone Dungeonform (with Mundusform submodule)
 
@@ -47,35 +47,19 @@ Primary tree: [`vendor/Mundusform`](../../vendor/Mundusform) (pin in [`vendor/RE
 | `vendor/Mundusform/Mundusform.sln` / `skse64.sln` | VS solutions |
 | `vendor/Mundusform/License` | MIT © 2020 Bryn Stringer — preserve |
 
-## 3. Build notes (placeholders)
+## 3. Build / deploy Mundusform
 
-Record the real commands in this section during Phase 1. Until then, use this checklist:
+See **[mundusform-build.md](mundusform-build.md)** for VS 2019 (`v142`), `Release|x64`, prebuilt 1.5.97 DLL, and MSBuild gaps.
 
-1. Open `vendor/Mundusform/Mundusform.sln` (or `skse64.sln`) in Visual Studio.  
-2. Select the configuration/platform matching your SKSE tree (often `x64` Release-like).  
-3. Ensure include/lib paths for SKSE and Skyrim common headers match your local SKSE source drop.  
-4. Build the plugin project that produces the SKSE DLL used by Mundusform/Undaunted naming.  
-5. Copy outputs + `datafiles` into the Skyrim `Data` folder (or a MO2 mod directory), or use `.\tools\ck-install.ps1`.  
-6. Launch via `skse64_loader` and confirm the toolbench / capture power loads.  
-7. For CK polish after bake: launch Creation Kit via **CKPE** (`ckpe_loader.exe`).
+Short version:
 
-**Known uncertainties to resolve on ingest:**
+1. Prefer copying `vendor/Mundusform/datafiles/` into MO2 (prebuilt DLL) on SE 1.5.97.  
+2. Or open `vendor/Mundusform/Mundusform.sln` in **VS 2019 C++**, build **Mundusform** `Release|x64`.  
+3. Launch via SKSE; polish baked cells with **CKPE**.
 
-- SE vs AE / 1.5.97 vs newer runtime offsets (`Undaunted/addrlib`)  
-- Whether hefftv fork already contains SkyMP-related hooks  
-- Papyrus script compile order and quest startup  
+## 4. Golden bake pipeline
 
-## 4. Exercise the inherited offline pipeline
-
-From the [Generating a Dungeon](https://github.com/kaosnyrb/Mundusform/wiki/Generating-a-Dungeon) wiki:
-
-1. Toolbench outside Whiterun; take Capture Area power.  
-2. Spawn dungeon via pillar; wait for rotate/translate.  
-3. Capture → `UndauntedRift.pas` under Documents\\My Games\\Skyrim Special Edition\\SKSE\\.  
-4. Copy into SSEEdit Edit Scripts; apply to a cell; save ESP.  
-5. CK: tiny navmesh edit → save → optimize.
-
-Use this as the **behavioral golden path** before changing the generator.
+Authoritative steps: **[golden-bake-pipeline.md](golden-bake-pipeline.md)** (in-game Capture → SSEEdit → CKPE; offline batch layouts via `tools/batch_generate_layouts.py`).
 
 ## 5. Map code to docs
 
@@ -97,6 +81,6 @@ When reading Mundusform sources, keep this cheatsheet:
 
 ## Next steps
 
-- Phase 1: vendor or subtree Mundusform sources into this repo with a recorded build.  
-- Phase 2: implement seedable graph generator behind a stable API.  
-- See [roadmap.md](../roadmap.md).  
+- Run Path A once on your machine and log it under `research/experiments/` (closes GP-1.4 evidence).  
+- Batch offline layouts: `python tools/batch_generate_layouts.py --seeds 1-20 ...`  
+- See [roadmap.md](../roadmap.md) and [STATUS.md](../management/STATUS.md).  
