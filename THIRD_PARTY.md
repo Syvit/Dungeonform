@@ -6,10 +6,10 @@ Dungeonform depends on or is inspired by third-party projects. Exact versions an
 
 | Project | Role | Link | License |
 |---------|------|------|---------|
-| **Mundusform** | Upstream inspiration and intended technical base | https://github.com/hefftv/Mundusform · [Nexus 37348](https://www.nexusmods.com/skyrimspecialedition/mods/37348) | MIT (see upstream) |
+| **Mundusform** | Upstream technical base (submodule) | https://github.com/hefftv/Mundusform · [Nexus 37348](https://www.nexusmods.com/skyrimspecialedition/mods/37348) | MIT © Bryn Stringer |
 | **Undaunted** | Reference host / rift consumer | https://github.com/kaosnyrb/Undaunted · [Nexus 35532](https://www.nexusmods.com/skyrimspecialedition/mods/35532) | See upstream |
 
-Mundusform source is **not** vendored in this repository yet. See [`vendor/README.md`](vendor/README.md).
+**Vendored pin:** [`vendor/Mundusform`](vendor/Mundusform) @ `4f7b2fbd555ad16b93c3e751b1b811cecce5e8d7` (`v1 release`). See [`vendor/README.md`](vendor/README.md).
 
 ## Required toolbench
 

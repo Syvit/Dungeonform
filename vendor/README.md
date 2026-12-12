@@ -1,38 +1,27 @@
 # vendor/
 
-Future home for **Mundusform** (and related) source used by Dungeonform.
+Home for **Mundusform** (and related) source used by Dungeonform.
 
 ## Current status
 
-**Nothing is vendored yet.** Do not clone the full [Mundusform](https://github.com/hefftv/Mundusform) tree into this directory unless the maintainers explicitly request it — the upstream repo is large, and this project is still in scaffold / early design.
+**Mundusform is vendored** as a git submodule:
 
-## Recommended approaches (when ready)
+| Path | Remote | Pinned commit |
+| --- | --- | --- |
+| [`vendor/Mundusform`](Mundusform/) | https://github.com/hefftv/Mundusform.git | `4f7b2fbd555ad16b93c3e751b1b811cecce5e8d7` (`v1 release`) |
 
-Prefer one of:
-
-### Git submodule
-
-```bash
-git submodule add https://github.com/hefftv/Mundusform.git vendor/Mundusform
+```powershell
 git submodule update --init --recursive
 ```
 
-Pin a known-good commit; document the pin in `THIRD_PARTY.md` and `CHANGELOG.md` (Unreleased).
+Attribution: MIT © Bryn Stringer — see [`THIRD_PARTY.md`](../THIRD_PARTY.md).
 
-### Git subtree
+## Product note
 
-Useful if you want Mundusform history merged into this repo without submodule workflow:
-
-```bash
-git remote add mundusform https://github.com/hefftv/Mundusform.git
-git fetch mundusform
-git subtree add --prefix=vendor/Mundusform mundusform main --squash
-```
-
-Update later with `git subtree pull` as needed.
+Dungeonform v1 ships **baked variety** via a CK authoring helper (seeded generate → bake → CKPE polish), not runtime endless PlaceAtMe as the player default. See [ADR 0005](../docs/decisions/0005-ck-authoring-helper-baked-variety.md). Mundusform SKSE remains the generate/capture engine for that toolbench.
 
 ## Guidelines
 
-- Record license and attribution in [`THIRD_PARTY.md`](../THIRD_PARTY.md).
-- Prefer extending Mundusform patterns over forking large unrelated copies.
-- Agents: **do not** vendor Mundusform automatically as part of routine scaffolding.
+- Prefer extending Mundusform patterns over inventing parallel architectures.
+- Record pin changes in `THIRD_PARTY.md` and `CHANGELOG.md` (Unreleased).
+- Do not commit large binary build outputs from the Mundusform tree into Dungeonform.

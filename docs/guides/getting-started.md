@@ -1,6 +1,6 @@
 # Guide: Getting started (developers)
 
-This repo ([Dungeonform](https://github.com/Syvit/Dungeonform)) is in **Phase 0 — docs scaffold**. There is not yet a buildable plugin tree here. Use this guide to set up a **reference** Mundusform tree and prepare for Phase 1 ingest.
+This repo ([Dungeonform](https://github.com/Syvit/Dungeonform)) is in **Phase 1 — ingest Mundusform**. Mundusform lives at [`vendor/Mundusform`](../../vendor/Mundusform) (submodule). Product target: seeded **CK authoring helper** → baked ESP variety ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)).
 
 ## Prerequisites (expected)
 
@@ -23,46 +23,41 @@ End-user install (Nexus FOMOD, CKPE, verify): [installation.md](installation.md)
 
 > Build steps below are **placeholders**. Do not treat them as verified CI for Dungeonform until Phase 1 records a working recipe.
 
-## 1. Clone Dungeonform
+## 1. Clone Dungeonform (with Mundusform submodule)
 
 ```bash
-git clone https://github.com/Syvit/Dungeonform.git
+git clone --recurse-submodules https://github.com/Syvit/Dungeonform.git
 cd Dungeonform
+# If you already cloned without submodules:
+git submodule update --init --recursive
 ```
 
 Read [docs/README.md](../README.md), [vision.md](../vision.md), and [roadmap.md](../roadmap.md).
 
-## 2. Clone Mundusform as a reference (do not invent sources here)
+## 2. Mundusform tree (vendored)
 
-Prefer the SkyMP-oriented fork unless you need upstream history:
-
-```bash
-# Reference only — sibling directory recommended
-git clone https://github.com/hefftv/Mundusform.git ../Mundusform
-# Original upstream if needed:
-# git clone https://github.com/kaosnyrb/Mundusform.git ../Mundusform-upstream
-```
-
-Important paths in Mundusform:
+Primary tree: [`vendor/Mundusform`](../../vendor/Mundusform) (pin in [`vendor/README.md`](../../vendor/README.md)). Optional sibling clone only if you need a second working copy.
 
 | Path | Contents |
 | --- | --- |
-| `Undaunted/` | Plugin logic (`BlockLibary`, `RiftManager`, navmesh tool, …) |
-| `datafiles/` | ESP / scripts / JSON payloads |
-| `docs/MundusBlockGuide` | Short authoring rules |
-| `Mundusform.sln` / `skse64.sln` | VS solutions |
-| `License` | MIT © 2020 Bryn Stringer — preserve |
+| `vendor/Mundusform/Undaunted/` | Plugin logic (`BlockLibary`, `RiftManager`, navmesh tool, …) |
+| `vendor/Mundusform/datafiles/` | ESP / scripts / JSON payloads |
+| `vendor/Mundusform/datafiles/Mundusform/Blocks/` | Sample Dwemer / Snow Elf block JSON |
+| `vendor/Mundusform/docs/MundusBlockGuide` | Short authoring rules |
+| `vendor/Mundusform/Mundusform.sln` / `skse64.sln` | VS solutions |
+| `vendor/Mundusform/License` | MIT © 2020 Bryn Stringer — preserve |
 
 ## 3. Build notes (placeholders)
 
 Record the real commands in this section during Phase 1. Until then, use this checklist:
 
-1. Open `Mundusform.sln` in Visual Studio.  
+1. Open `vendor/Mundusform/Mundusform.sln` (or `skse64.sln`) in Visual Studio.  
 2. Select the configuration/platform matching your SKSE tree (often `x64` Release-like).  
 3. Ensure include/lib paths for SKSE and Skyrim common headers match your local SKSE source drop.  
 4. Build the plugin project that produces the SKSE DLL used by Mundusform/Undaunted naming.  
-5. Copy outputs + `datafiles` into the Skyrim `Data` folder (or a MO2 mod directory).  
-6. Launch via `skse64_loader` and confirm the toolbench / capture power loads.
+5. Copy outputs + `datafiles` into the Skyrim `Data` folder (or a MO2 mod directory), or use `.\tools\ck-install.ps1`.  
+6. Launch via `skse64_loader` and confirm the toolbench / capture power loads.  
+7. For CK polish after bake: launch Creation Kit via **CKPE** (`ckpe_loader.exe`).
 
 **Known uncertainties to resolve on ingest:**
 

@@ -19,6 +19,13 @@
       "description": "Offline-friendly settings mirror for tooling dry-runs."
     },
     {
+      "id": "blocks-readme",
+      "source": "Mundusform/Blocks/README.md",
+      "dest": "Mundusform/Blocks/README.md",
+      "required": true,
+      "description": "Author install notes for Mundusform array JSON tiles (ADR 0004)."
+    },
+    {
       "id": "layout-sidecar-dir",
       "source": "Dungeonform/layouts/.gitkeep",
       "dest": "Dungeonform/layouts/.gitkeep",

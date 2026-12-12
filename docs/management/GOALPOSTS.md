@@ -69,10 +69,10 @@ Explicit pass/fail targets for Dungeonform. **This is the source of truth for pr
 
 | | |
 | --- | --- |
-| **Status** | open |
+| **Status** | done |
 | **Owner** | — |
 | **Acceptance** | Mundusform sources available under `vendor/mundusform` (submodule or subtree) per [`vendor/README.md`](../../vendor/README.md); MIT © Bryn Stringer preserved; THIRD_PARTY updated if needed. |
-| **Evidence** | |
+| **Evidence** | Submodule [`vendor/Mundusform`](../../vendor/Mundusform) @ `4f7b2fbd555ad16b93c3e751b1b811cecce5e8d7`; [`THIRD_PARTY.md`](../../THIRD_PARTY.md); ADR 0004/0005 |
 
 ### GP-1.2 — Reproducible build
 
