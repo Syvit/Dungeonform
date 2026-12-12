@@ -20,7 +20,9 @@ This expands Mundusform’s `docs/MundusBlockGuide` and the [Adding new blocks](
 3. Use the **player navmesh tool** to walk the floor and lay joined quads of a **single** size.  
 4. Run the **cell snapshot** tool to capture refs into block JSON.  
 5. Hand-edit JSON: set `type`, entrance, exits, bounding box; prune junk refs.  
-6. Drop the block into the tileset library folder and reload (exact reload hook TBD after Phase 1 ingest).
+6. Copy the file to `Data/Mundusform/Blocks/` (see [Adding tiles](#adding-tiles-upload)). Restart or re-run `InitSystem` — there is no hot reload.
+
+> **Runtime format:** the SKSE plugin reads **Mundusform array JSON**, not `schemas/tile.schema.json`. See [ADR 0004](../decisions/0004-mundusform-block-format-and-upload.md).
 
 ### B. Hand-authored JSON
 
@@ -82,6 +84,31 @@ Use when snapshot noise is high or you need precise exits. Start from a known-go
 2. Force a tiny profile (one room) or use the toolbench spawn.  
 3. Verify: entrance alignment, yaw on corners, nav continuity, no AABB rejects on valid straight builds.  
 4. Capture SSEEdit output once offline path is available and inspect in CK.
+
+## Adding tiles (“upload”)
+
+There is no in-game or web upload. You **install block JSON files** where the plugin already looks for them.
+
+**Path (required):**
+
+```text
+Data/Mundusform/Blocks/YourBlockName.json
+```
+
+**Rules (from upstream `StartupManager::LoadBlocks`):**
+
+- **One JSON file = one block.** Use the [Mundusform array format](https://github.com/kaosnyrb/Mundusform/wiki/Adding-new-blocks) (type, bbox, entrance, forms, nav quads, exits).  
+- **Flat folder only** — files in subfolders like `disabled/` are **not** loaded. Keep active blocks directly in `Blocks/`.  
+- **Matching is by strings** — exit `exittype` must match the next block’s entrance tileset id (e.g. `DweFacadeHallSm1way01`).  
+- **No hot reload** — blocks load when you call `InitSystem` at session start. Add files, then restart or re-init.
+
+**Ways to ship tiles to players:**
+
+1. **Separate Nexus mod** — Data tree contains only `Mundusform/Blocks/*.json` (and deps if you use custom meshes in an ESP).  
+2. **Merge into your Dungeonform MO2 mod** — same `Mundusform/Blocks/` path alongside `Settings.json`.  
+3. **GitHub / zip** — users drop files into their mod folder manually.
+
+The draft object tiles under `examples/tiles/` are for the **offline Python generator** only until a converter exists ([ADR 0004](../decisions/0004-mundusform-block-format-and-upload.md)).
 
 ## Planned authoring extras (Dungeonform)
 

@@ -21,7 +21,7 @@ This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform
 | [guides/nexus-publishing.md](guides/nexus-publishing.md) | FOMOD zip + Nexus upload steps |
 | [dependencies/creation-kit-stack.md](dependencies/creation-kit-stack.md) | SE/CK/**CKPE**/SSEEdit dependencies (CKPE required) |
 | [dependencies/companion-tools.md](dependencies/companion-tools.md) | Companion mods/scripts that unblock bake→CK |
-| [guides/block-authoring.md](guides/block-authoring.md) | Authoring tiles (expanded MundusBlockGuide) |
+| [guides/block-authoring.md](guides/block-authoring.md) | Authoring tiles + installing blocks in `Mundusform/Blocks/` |
 | [guides/procedural-generation.md](guides/procedural-generation.md) | How the generator is intended to work |
 | [api/papyrus.md](api/papyrus.md) | Planned Papyrus API |
 | [api/json-schema.md](api/json-schema.md) | Tile / block JSON documentation |

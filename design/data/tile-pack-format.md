@@ -1,8 +1,30 @@
 # Tile pack format
 
-How Dungeonform expects tile packs to be packaged. Format is a **design target**; loaders are not implemented in this scaffold.
+How Dungeonform expects tile packs to be packaged.
 
-## Pack layout (proposed)
+> **Status (2026-08-27):** Runtime loading follows **Mundusform** today. See [ADR 0004](../docs/decisions/0004-mundusform-block-format-and-upload.md).
+
+## Runtime layout (what the SKSE plugin loads)
+
+```text
+Data/Mundusform/
+  Settings.json          # [key, value, description] tuples
+  Blocks/
+    MyHall01.json        # one Mundusform array block per file (top-level only)
+    MyRoom01.json
+  Rifts/                 # optional preauthored ref lists (legacy)
+    SomeRift.json
+```
+
+- **No `pack.json` manifest** at runtime — the plugin scans `Blocks/*.json` on `InitSystem`.  
+- **Tile “upload”** = install JSON files under `Blocks/` via MO2 or manual copy.  
+- Sample block: [DweFacadeHallSm1way01.json](https://github.com/hefftv/Mundusform/blob/master/datafiles/Mundusform/Blocks/DweFacadeHallSm1way01.json).
+
+Authoring guide: [block-authoring.md](../docs/guides/block-authoring.md).
+
+## Planned pack layout (offline / tooling — not runtime yet)
+
+For future tooling, CI, and the offline graph generator, we may also use a richer pack folder:
 
 ```text
 my-nordic-pack/
