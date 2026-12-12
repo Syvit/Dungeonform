@@ -1,0 +1,76 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.seruinshallbg1way01-01",
+  "type": "corridor",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": [
+        "SERuinsHallBg1Way01",
+        "mundusform",
+        "quad-128",
+        "bearing-0"
+      ],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": [
+    "mundusform",
+    "corridor",
+    "mundusform-converted",
+    "connector-seruinshallbg1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 14391
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "SERuinsHallBg1Way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block SERuinsHallBg1Way01_01"
+}

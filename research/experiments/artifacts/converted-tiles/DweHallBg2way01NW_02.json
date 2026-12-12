@@ -1,0 +1,80 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwehallbg2way01nw-02",
+  "type": "corridor",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "W",
+      "tags": [
+        "DweHallBg1way01",
+        "mundusform",
+        "quad-128",
+        "bearing--90"
+      ],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": [
+    "mundusform",
+    "corridor",
+    "mundusform-converted",
+    "connector-dwehallbg1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 312676
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 755613
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "DweHallBg1way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweHallBg2way01NW_02"
+}

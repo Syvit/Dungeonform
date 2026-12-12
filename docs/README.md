@@ -18,6 +18,8 @@ This repo is past **Phase 0 scaffold** and entering **Phase 1 (ingest Mundusform
 | [guides/mundusform-build.md](guides/mundusform-build.md) | **GP-1.2** SKSE build recipe + prebuilt 1.5.97 path |
 | [guides/golden-bake-pipeline.md](guides/golden-bake-pipeline.md) | **GP-1.4** generate → `.pas` → SSEEdit → CKPE |
 | [architecture/mundusform-capability-inventory.md](architecture/mundusform-capability-inventory.md) | **GP-1.3** natives, JSON paths, modules |
+| [../tools/xedit/README.md](../tools/xedit/README.md) | SSEEdit selected-cell bake patch (BL-44) |
+| [../tools/mundusform_convert.py](../tools/mundusform_convert.py) | Mundusform Blocks → object-schema tiles (BL-01) |
 | [guides/installation.md](guides/installation.md) | **Install guide** — MO2, CKPE, verify, uninstall |
 | [guides/testing.md](guides/testing.md) | Pytest, offline generate, env vars |
 | [guides/creation-kit-integration.md](guides/creation-kit-integration.md) | CK/Data install, bake pipeline |

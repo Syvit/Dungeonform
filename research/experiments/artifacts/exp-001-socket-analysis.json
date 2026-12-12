@@ -32,11 +32,28 @@
     ],
     "exitTypesWithNoProvider": []
   },
+  "r1": {
+    "description": "R0 match AND exit.quadsize equals at least one provider entranceQuadsize",
+    "checked": 47,
+    "quadsizeMatch": 47,
+    "quadsizeMismatch": [],
+    "missingQuadsize": [],
+    "matchRateAmongR0": 1.0,
+    "strictPassRate": 1.0
+  },
   "blocks": [
     {
       "path": "DweFacadeHallSm1way01.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -48,6 +65,14 @@
       "path": "DweFacadeHallSm1way01_Enterance.json",
       "type": "Entrance",
       "entranceId": "Entrance",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -59,6 +84,8 @@
       "path": "DweFacadeHallSm1way01_Exit.json",
       "type": "exit",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 24,
@@ -68,6 +95,14 @@
       "path": "DweFacadeHallSm1way02.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -79,6 +114,14 @@
       "path": "DweFacadeHallSm1way03.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -90,6 +133,14 @@
       "path": "DweFacadeHallSm1way04.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -101,6 +152,14 @@
       "path": "DweFacadeHallSm1way05.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -112,6 +171,14 @@
       "path": "DweFacadeHallSm1way06.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -123,6 +190,14 @@
       "path": "DweFacadeHallSm1way07.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -134,6 +209,14 @@
       "path": "DweFacadeHallSm1way08.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -145,6 +228,14 @@
       "path": "DweFacadeHallSm1way09.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -156,6 +247,14 @@
       "path": "DweFacadeHallSm1wayRamp01_down.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -167,6 +266,14 @@
       "path": "DweFacadeHallSm1wayRamp01_up.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -178,6 +285,14 @@
       "path": "DweFacadeHallSm2way01_NE.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -189,6 +304,14 @@
       "path": "DweFacadeHallSm2way01_NE03.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -200,6 +323,14 @@
       "path": "DweFacadeHallSm2way01_NW.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -211,6 +342,14 @@
       "path": "DweFacadeHallSm2way01_NW03.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -222,6 +361,24 @@
       "path": "DweFacadeHallSm4way01.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        },
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 90
+        },
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01",
         "DweFacadeHallSm1way01",
@@ -235,6 +392,14 @@
       "path": "DweFacadeHallSm_room02.json",
       "type": "room",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -246,6 +411,24 @@
       "path": "DweFacadeHallSm_room03.json",
       "type": "room",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        },
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": -90
+        },
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01",
         "DweFacadeHallSm1way01",
@@ -259,6 +442,19 @@
       "path": "DweFacadeHallSm_room04.json",
       "type": "room",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        },
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01",
         "DweFacadeHallSm1way01"
@@ -271,6 +467,8 @@
       "path": "DweFacadeHallSm_sideroom01.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 23,
@@ -280,6 +478,8 @@
       "path": "DweFacadeHallSmEndCap01.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 1,
@@ -289,6 +489,8 @@
       "path": "DweFacadeHallSmEndCap02.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 2,
@@ -298,6 +500,8 @@
       "path": "DweFacadeHallSmEndCap03.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 3,
@@ -307,6 +511,8 @@
       "path": "DweFacadeHallSmEndCap04.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 3,
@@ -316,6 +522,8 @@
       "path": "DweFacadeHallSmEndCap05.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 2,
@@ -325,6 +533,14 @@
       "path": "DweFacadeHallSmtoBg.json",
       "type": "hall",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -336,6 +552,14 @@
       "path": "DweHallBg1way01_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -347,6 +571,14 @@
       "path": "DweHallBg1way01_02.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -358,6 +590,14 @@
       "path": "DweHallBg1way01_03.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -369,6 +609,8 @@
       "path": "DweHallBg1way01_end.json",
       "type": "end",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 1,
@@ -378,6 +620,14 @@
       "path": "DweHallBg1way01_entrance.json",
       "type": "Entrance",
       "entranceId": "Entrance",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -389,6 +639,8 @@
       "path": "DweHallBg1way01_exit.json",
       "type": "exit",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 2,
@@ -398,6 +650,14 @@
       "path": "DweHallBg1way01_room01.json",
       "type": "room",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -409,6 +669,14 @@
       "path": "DweHallBg1way01toSm.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweFacadeHallSm1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweFacadeHallSm1way01"
       ],
@@ -420,6 +688,14 @@
       "path": "DweHallBg2way01NE_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -431,6 +707,14 @@
       "path": "DweHallBg2way01NE_02.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -442,6 +726,14 @@
       "path": "DweHallBg2way01NW_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -453,6 +745,14 @@
       "path": "DweHallBg2way01NW_02.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -464,6 +764,24 @@
       "path": "DweHallBg4way01_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        },
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 90
+        },
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01",
         "DweHallBg1way01",
@@ -477,6 +795,14 @@
       "path": "DweHallBgRampdown_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -488,6 +814,14 @@
       "path": "DweHallBgRampup_01.json",
       "type": "hall",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "DweHallBg1way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "DweHallBg1way01"
       ],
@@ -499,6 +833,8 @@
       "path": "DweWallbg01.json",
       "type": "end",
       "entranceId": "DweHallBg1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 1,
@@ -508,6 +844,8 @@
       "path": "DweWallHalf01.json",
       "type": "end",
       "entranceId": "DweFacadeHallSm1way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 1,
@@ -517,6 +855,14 @@
       "path": "SERuinsHallBg1Way01_01.json",
       "type": "hall",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],
@@ -528,6 +874,14 @@
       "path": "SERuinsHallBg1Way01_02.json",
       "type": "hall",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],
@@ -539,6 +893,8 @@
       "path": "SERuinsHallBg_end.json",
       "type": "end",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 2,
@@ -548,6 +904,14 @@
       "path": "SERuinsHallBg_entrance.json",
       "type": "Entrance",
       "entranceId": "Entrance",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],
@@ -559,6 +923,8 @@
       "path": "SERuinsHallBg_exit.json",
       "type": "exit",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [],
       "exitTypes": [],
       "exitCount": 0,
       "formCount": 2,
@@ -568,6 +934,14 @@
       "path": "SERuinsHallBg_room01.json",
       "type": "room",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": 0
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],
@@ -579,6 +953,14 @@
       "path": "SERuinsHallBgNE_01.json",
       "type": "hall",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": 90
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],
@@ -590,6 +972,14 @@
       "path": "SERuinsHallBgNW_01.json",
       "type": "hall",
       "entranceId": "SERuinsHallBg1Way01",
+      "entranceQuadsize": 128,
+      "exits": [
+        {
+          "exittype": "SERuinsHallBg1Way01",
+          "quadsize": 128,
+          "bearing": -90
+        }
+      ],
       "exitTypes": [
         "SERuinsHallBg1Way01"
       ],

@@ -32,3 +32,6 @@ def test_analyze_vendor_blocks(repo_root: Path, tmp_path: Path):
     assert report["parsedOk"] >= 10
     assert report["r0"]["totalExits"] >= 1
     assert "matchRate" in report["r0"]
+    assert "r1" in report
+    assert report["r1"]["checked"] >= 1
+    assert report["r1"]["quadsizeMatch"] >= 1

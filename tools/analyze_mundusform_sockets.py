@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline Mundusform Blocks/ socket analysis (EXP-001 R0) — no Skyrim required.
+"""Offline Mundusform Blocks/ socket analysis (EXP-001 R0/R1) — no Skyrim required.
 
 Reads array-format block JSON from vendor (or any Blocks directory).
 
@@ -17,6 +17,13 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 
+def _as_int(value) -> int | None:
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
+
+
 def load_block(path: Path) -> dict | None:
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -29,17 +36,30 @@ def load_block(path: Path) -> dict | None:
     exits = data[5]
     block_type = type_row[0] if type_row else "?"
     entrance_id = entrance[0] if isinstance(entrance, list) and entrance else None
-    exit_types: list[str] = []
+    entrance_quad = None
+    if isinstance(entrance, list) and len(entrance) > 4:
+        entrance_quad = _as_int(entrance[4])
+
+    exit_rows: list[dict] = []
     if isinstance(exits, list):
         for ex in exits:
-            if isinstance(ex, list) and ex:
-                exit_types.append(str(ex[0]))
+            if not isinstance(ex, list) or not ex:
+                continue
+            exit_rows.append(
+                {
+                    "exittype": str(ex[0]),
+                    "quadsize": _as_int(ex[4]) if len(ex) > 4 else None,
+                    "bearing": _as_int(ex[5]) if len(ex) > 5 else None,
+                }
+            )
     return {
         "path": path.name,
         "type": str(block_type),
         "entranceId": entrance_id,
-        "exitTypes": exit_types,
-        "exitCount": len(exit_types),
+        "entranceQuadsize": entrance_quad,
+        "exits": exit_rows,
+        "exitTypes": [e["exittype"] for e in exit_rows],
+        "exitCount": len(exit_rows),
         "formCount": len(data[3]) if isinstance(data[3], list) else 0,
         "navCount": len(data[4]) if isinstance(data[4], list) else 0,
     }
@@ -62,24 +82,56 @@ def analyze(blocks_dir: Path) -> dict:
     entrance_ids = {b["entranceId"] for b in blocks if b.get("entranceId")}
     exit_ids = Counter(t for b in blocks for t in b["exitTypes"])
 
-    # R0: exittype string must equal some block's entranceId
+    providers: dict[str, list[dict]] = defaultdict(list)
+    for b in blocks:
+        if b.get("entranceId"):
+            providers[str(b["entranceId"])].append(
+                {"path": b["path"], "entranceQuadsize": b.get("entranceQuadsize")}
+            )
+
     unmatched_exits: Counter[str] = Counter()
     matched_edges = 0
     total_exits = 0
-    providers: dict[str, list[str]] = defaultdict(list)
-    for b in blocks:
-        if b.get("entranceId"):
-            providers[str(b["entranceId"])].append(b["path"])
+
+    # R1: among R0-matched exits, does exit.quadsize equal *some* provider entranceQuadsize?
+    r1_checked = 0
+    r1_ok = 0
+    r1_mismatch: list[dict] = []
+    r1_missing_size: list[dict] = []
 
     for b in blocks:
-        for et in b["exitTypes"]:
+        for ex in b.get("exits") or []:
             total_exits += 1
-            if et in providers:
-                matched_edges += 1
-            else:
+            et = ex["exittype"]
+            if et not in providers:
                 unmatched_exits[et] += 1
+                continue
+            matched_edges += 1
+            r1_checked += 1
+            exit_q = ex.get("quadsize")
+            provider_sizes = {
+                p.get("entranceQuadsize") for p in providers[et]
+            }
+            if exit_q is None or all(s is None for s in provider_sizes):
+                r1_missing_size.append(
+                    {"from": b["path"], "exittype": et, "exitQuadsize": exit_q}
+                )
+                continue
+            if exit_q in provider_sizes:
+                r1_ok += 1
+            else:
+                r1_mismatch.append(
+                    {
+                        "from": b["path"],
+                        "exittype": et,
+                        "exitQuadsize": exit_q,
+                        "providerQuadsizes": sorted(
+                            s for s in provider_sizes if s is not None
+                        ),
+                    }
+                )
 
-    orphans = sorted(entrance_ids - set(exit_ids))  # entrances never targeted
+    orphans = sorted(str(x) for x in (entrance_ids - set(exit_ids)))
     missing_targets = sorted(unmatched_exits.keys())
 
     return {
@@ -98,6 +150,19 @@ def analyze(blocks_dir: Path) -> dict:
             "matchRate": (matched_edges / total_exits) if total_exits else None,
             "entranceIdsNeverUsedAsExitTarget": orphans,
             "exitTypesWithNoProvider": missing_targets,
+        },
+        "r1": {
+            "description": (
+                "R0 match AND exit.quadsize equals at least one provider entranceQuadsize"
+            ),
+            "checked": r1_checked,
+            "quadsizeMatch": r1_ok,
+            "quadsizeMismatch": r1_mismatch,
+            "missingQuadsize": r1_missing_size,
+            "matchRateAmongR0": (r1_ok / r1_checked) if r1_checked else None,
+            "strictPassRate": (
+                (r1_ok / r1_checked) if r1_checked and not r1_missing_size else None
+            ),
         },
         "blocks": blocks,
     }
@@ -120,18 +185,21 @@ def main(argv: list[str] | None = None) -> int:
 
     report = analyze(args.blocks)
     r0 = report["r0"]
+    r1 = report["r1"]
     print(
         f"blocks={report['parsedOk']}/{report['blockFileCount']} "
         f"types={report['byType']} "
-        f"R0 match={r0['matchedExits']}/{r0['totalExits']} "
-        f"({(r0['matchRate'] or 0):.1%})"
+        f"R0={r0['matchedExits']}/{r0['totalExits']} "
+        f"({(r0['matchRate'] or 0):.1%}) "
+        f"R1={r1['quadsizeMatch']}/{r1['checked']} "
+        f"({(r1['matchRateAmongR0'] or 0):.1%}) "
+        f"mismatch={len(r1['quadsizeMismatch'])} missingSize={len(r1['missingQuadsize'])}"
     )
     if r0["exitTypesWithNoProvider"]:
         print("unmatched exit types:", ", ".join(r0["exitTypesWithNoProvider"]))
 
     if args.out:
         args.out.parent.mkdir(parents=True, exist_ok=True)
-        # omit full block dump in default? keep it for EXP artifacts
         args.out.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
         print(f"wrote {args.out}")
 
@@ -143,6 +211,10 @@ def main(argv: list[str] | None = None) -> int:
             f"- By type: `{report['byType']}`",
             f"- R0 matched exits: **{r0['matchedExits']}/{r0['totalExits']}**"
             f" ({(r0['matchRate'] or 0):.1%})",
+            f"- R1 quadsize match (among R0): **{r1['quadsizeMatch']}/{r1['checked']}**"
+            f" ({(r1['matchRateAmongR0'] or 0):.1%})",
+            f"- R1 mismatches: **{len(r1['quadsizeMismatch'])}**",
+            f"- R1 missing quadsize fields: **{len(r1['missingQuadsize'])}**",
             "",
             "## Exit types with no entrance provider",
             "",
@@ -150,6 +222,17 @@ def main(argv: list[str] | None = None) -> int:
         if r0["exitTypesWithNoProvider"]:
             for t in r0["exitTypesWithNoProvider"]:
                 lines.append(f"- `{t}` (count={r0['unmatchedExits'].get(t, 0)})")
+        else:
+            lines.append("_None._")
+        lines.extend(["", "## R1 quadsize mismatches", ""])
+        if r1["quadsizeMismatch"]:
+            for row in r1["quadsizeMismatch"][:30]:
+                lines.append(
+                    f"- `{row['from']}` → `{row['exittype']}` "
+                    f"exit={row['exitQuadsize']} providers={row['providerQuadsizes']}"
+                )
+            if len(r1["quadsizeMismatch"]) > 30:
+                lines.append(f"- … +{len(r1['quadsizeMismatch']) - 30} more")
         else:
             lines.append("_None._")
         lines.append("")

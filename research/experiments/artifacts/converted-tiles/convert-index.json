@@ -1,0 +1,270 @@
+{
+  "ok": [
+    {
+      "source": "DweFacadeHallSm1way01.json",
+      "id": "mundusform.dwefacadehallsm1way01",
+      "out": "DweFacadeHallSm1way01.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way01_Enterance.json",
+      "id": "mundusform.dwefacadehallsm1way01-enterance",
+      "out": "DweFacadeHallSm1way01_Enterance.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way01_Exit.json",
+      "id": "mundusform.dwefacadehallsm1way01-exit",
+      "out": "DweFacadeHallSm1way01_Exit.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way02.json",
+      "id": "mundusform.dwefacadehallsm1way02",
+      "out": "DweFacadeHallSm1way02.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way03.json",
+      "id": "mundusform.dwefacadehallsm1way03",
+      "out": "DweFacadeHallSm1way03.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way04.json",
+      "id": "mundusform.dwefacadehallsm1way04",
+      "out": "DweFacadeHallSm1way04.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way05.json",
+      "id": "mundusform.dwefacadehallsm1way05",
+      "out": "DweFacadeHallSm1way05.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way06.json",
+      "id": "mundusform.dwefacadehallsm1way06",
+      "out": "DweFacadeHallSm1way06.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way07.json",
+      "id": "mundusform.dwefacadehallsm1way07",
+      "out": "DweFacadeHallSm1way07.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way08.json",
+      "id": "mundusform.dwefacadehallsm1way08",
+      "out": "DweFacadeHallSm1way08.json"
+    },
+    {
+      "source": "DweFacadeHallSm1way09.json",
+      "id": "mundusform.dwefacadehallsm1way09",
+      "out": "DweFacadeHallSm1way09.json"
+    },
+    {
+      "source": "DweFacadeHallSm1wayRamp01_down.json",
+      "id": "mundusform.dwefacadehallsm1wayramp01-down",
+      "out": "DweFacadeHallSm1wayRamp01_down.json"
+    },
+    {
+      "source": "DweFacadeHallSm1wayRamp01_up.json",
+      "id": "mundusform.dwefacadehallsm1wayramp01-up",
+      "out": "DweFacadeHallSm1wayRamp01_up.json"
+    },
+    {
+      "source": "DweFacadeHallSm2way01_NE.json",
+      "id": "mundusform.dwefacadehallsm2way01-ne",
+      "out": "DweFacadeHallSm2way01_NE.json"
+    },
+    {
+      "source": "DweFacadeHallSm2way01_NE03.json",
+      "id": "mundusform.dwefacadehallsm2way01-ne03",
+      "out": "DweFacadeHallSm2way01_NE03.json"
+    },
+    {
+      "source": "DweFacadeHallSm2way01_NW.json",
+      "id": "mundusform.dwefacadehallsm2way01-nw",
+      "out": "DweFacadeHallSm2way01_NW.json"
+    },
+    {
+      "source": "DweFacadeHallSm2way01_NW03.json",
+      "id": "mundusform.dwefacadehallsm2way01-nw03",
+      "out": "DweFacadeHallSm2way01_NW03.json"
+    },
+    {
+      "source": "DweFacadeHallSm4way01.json",
+      "id": "mundusform.dwefacadehallsm4way01",
+      "out": "DweFacadeHallSm4way01.json"
+    },
+    {
+      "source": "DweFacadeHallSm_room02.json",
+      "id": "mundusform.dwefacadehallsm-room02",
+      "out": "DweFacadeHallSm_room02.json"
+    },
+    {
+      "source": "DweFacadeHallSm_room03.json",
+      "id": "mundusform.dwefacadehallsm-room03",
+      "out": "DweFacadeHallSm_room03.json"
+    },
+    {
+      "source": "DweFacadeHallSm_room04.json",
+      "id": "mundusform.dwefacadehallsm-room04",
+      "out": "DweFacadeHallSm_room04.json"
+    },
+    {
+      "source": "DweFacadeHallSm_sideroom01.json",
+      "id": "mundusform.dwefacadehallsm-sideroom01",
+      "out": "DweFacadeHallSm_sideroom01.json"
+    },
+    {
+      "source": "DweFacadeHallSmEndCap01.json",
+      "id": "mundusform.dwefacadehallsmendcap01",
+      "out": "DweFacadeHallSmEndCap01.json"
+    },
+    {
+      "source": "DweFacadeHallSmEndCap02.json",
+      "id": "mundusform.dwefacadehallsmendcap02",
+      "out": "DweFacadeHallSmEndCap02.json"
+    },
+    {
+      "source": "DweFacadeHallSmEndCap03.json",
+      "id": "mundusform.dwefacadehallsmendcap03",
+      "out": "DweFacadeHallSmEndCap03.json"
+    },
+    {
+      "source": "DweFacadeHallSmEndCap04.json",
+      "id": "mundusform.dwefacadehallsmendcap04",
+      "out": "DweFacadeHallSmEndCap04.json"
+    },
+    {
+      "source": "DweFacadeHallSmEndCap05.json",
+      "id": "mundusform.dwefacadehallsmendcap05",
+      "out": "DweFacadeHallSmEndCap05.json"
+    },
+    {
+      "source": "DweFacadeHallSmtoBg.json",
+      "id": "mundusform.dwefacadehallsmtobg",
+      "out": "DweFacadeHallSmtoBg.json"
+    },
+    {
+      "source": "DweHallBg1way01_01.json",
+      "id": "mundusform.dwehallbg1way01-01",
+      "out": "DweHallBg1way01_01.json"
+    },
+    {
+      "source": "DweHallBg1way01_02.json",
+      "id": "mundusform.dwehallbg1way01-02",
+      "out": "DweHallBg1way01_02.json"
+    },
+    {
+      "source": "DweHallBg1way01_03.json",
+      "id": "mundusform.dwehallbg1way01-03",
+      "out": "DweHallBg1way01_03.json"
+    },
+    {
+      "source": "DweHallBg1way01_end.json",
+      "id": "mundusform.dwehallbg1way01-end",
+      "out": "DweHallBg1way01_end.json"
+    },
+    {
+      "source": "DweHallBg1way01_entrance.json",
+      "id": "mundusform.dwehallbg1way01-entrance",
+      "out": "DweHallBg1way01_entrance.json"
+    },
+    {
+      "source": "DweHallBg1way01_exit.json",
+      "id": "mundusform.dwehallbg1way01-exit",
+      "out": "DweHallBg1way01_exit.json"
+    },
+    {
+      "source": "DweHallBg1way01_room01.json",
+      "id": "mundusform.dwehallbg1way01-room01",
+      "out": "DweHallBg1way01_room01.json"
+    },
+    {
+      "source": "DweHallBg1way01toSm.json",
+      "id": "mundusform.dwehallbg1way01tosm",
+      "out": "DweHallBg1way01toSm.json"
+    },
+    {
+      "source": "DweHallBg2way01NE_01.json",
+      "id": "mundusform.dwehallbg2way01ne-01",
+      "out": "DweHallBg2way01NE_01.json"
+    },
+    {
+      "source": "DweHallBg2way01NE_02.json",
+      "id": "mundusform.dwehallbg2way01ne-02",
+      "out": "DweHallBg2way01NE_02.json"
+    },
+    {
+      "source": "DweHallBg2way01NW_01.json",
+      "id": "mundusform.dwehallbg2way01nw-01",
+      "out": "DweHallBg2way01NW_01.json"
+    },
+    {
+      "source": "DweHallBg2way01NW_02.json",
+      "id": "mundusform.dwehallbg2way01nw-02",
+      "out": "DweHallBg2way01NW_02.json"
+    },
+    {
+      "source": "DweHallBg4way01_01.json",
+      "id": "mundusform.dwehallbg4way01-01",
+      "out": "DweHallBg4way01_01.json"
+    },
+    {
+      "source": "DweHallBgRampdown_01.json",
+      "id": "mundusform.dwehallbgrampdown-01",
+      "out": "DweHallBgRampdown_01.json"
+    },
+    {
+      "source": "DweHallBgRampup_01.json",
+      "id": "mundusform.dwehallbgrampup-01",
+      "out": "DweHallBgRampup_01.json"
+    },
+    {
+      "source": "DweWallbg01.json",
+      "id": "mundusform.dwewallbg01",
+      "out": "DweWallbg01.json"
+    },
+    {
+      "source": "DweWallHalf01.json",
+      "id": "mundusform.dwewallhalf01",
+      "out": "DweWallHalf01.json"
+    },
+    {
+      "source": "SERuinsHallBg1Way01_01.json",
+      "id": "mundusform.seruinshallbg1way01-01",
+      "out": "SERuinsHallBg1Way01_01.json"
+    },
+    {
+      "source": "SERuinsHallBg1Way01_02.json",
+      "id": "mundusform.seruinshallbg1way01-02",
+      "out": "SERuinsHallBg1Way01_02.json"
+    },
+    {
+      "source": "SERuinsHallBg_end.json",
+      "id": "mundusform.seruinshallbg-end",
+      "out": "SERuinsHallBg_end.json"
+    },
+    {
+      "source": "SERuinsHallBg_entrance.json",
+      "id": "mundusform.seruinshallbg-entrance",
+      "out": "SERuinsHallBg_entrance.json"
+    },
+    {
+      "source": "SERuinsHallBg_exit.json",
+      "id": "mundusform.seruinshallbg-exit",
+      "out": "SERuinsHallBg_exit.json"
+    },
+    {
+      "source": "SERuinsHallBg_room01.json",
+      "id": "mundusform.seruinshallbg-room01",
+      "out": "SERuinsHallBg_room01.json"
+    },
+    {
+      "source": "SERuinsHallBgNE_01.json",
+      "id": "mundusform.seruinshallbgne-01",
+      "out": "SERuinsHallBgNE_01.json"
+    },
+    {
+      "source": "SERuinsHallBgNW_01.json",
+      "id": "mundusform.seruinshallbgnw-01",
+      "out": "SERuinsHallBgNW_01.json"
+    }
+  ],
+  "errors": []
+}

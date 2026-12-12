@@ -11,7 +11,7 @@ Size: **S** ≤1 day · **M** ~2–5 days · **L** week+ · **XL** multi-week
 
 | ID | Item | Pri | Size | Goalpost / notes |
 | --- | --- | --- | --- | --- |
-| BL-01 | Object-form JSON migrator from Mundusform array blocks | P1 | M | GP-2.6 |
+| BL-01 | Object-form JSON migrator from Mundusform array blocks | P1 | M | GP-2.6 · started: `tools/mundusform_convert.py` |
 | BL-02 | Profile schema (`dwemer_small`, budgets, weights) | P1 | M | GP-5.3 |
 | BL-03 | Graph dump JSON for debugging layouts (no PlaceAtMe) | P1 | S | Supports GP-2.2 |
 | BL-04 | Backtracking limit + structured reject reasons API | P1 | M | GP-2.3 |
@@ -58,7 +58,7 @@ Size: **S** ≤1 day · **M** ~2–5 days · **L** week+ · **XL** multi-week
 | BL-41 | Issue labels (`goalpost`, `phase-N`, `research`) | P2 | S | |
 | BL-42 | Release checklist dry-run for `0.1.0` | P2 | S | [CHECKLISTS.md](CHECKLISTS.md) |
 | BL-43 | CODEOWNERS expand when collaborators join | P2 | S | |
-| BL-44 | Author `tools/xedit/` bake script from Mundusform `.pas` patterns | P1 | L | companion-tools · GP-1.4 |
+| BL-44 | Author `tools/xedit/` bake script from Mundusform `.pas` patterns | P1 | L | companion-tools · GP-1.4 · started: patch + stub `.pas` |
 | BL-45 | Document Champollion pass over Mundusform `.pex` in GP-1.3 inventory | P1 | S | companion-tools |
 | BL-46 | MO2 executable presets snippet (CKPE + AppID 1946180) in getting-started | P2 | S | CKPE required |
 | BL-47 | Nexus page soft-requirements + first scaffold upload dry-run | P1 | S | packaging/nexus |

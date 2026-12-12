@@ -1,0 +1,500 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.seruinshallbg-room01",
+  "type": "chamber",
+  "size": {
+    "x": 4,
+    "y": 10,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": [
+        "SERuinsHallBg1Way01",
+        "mundusform",
+        "quad-128",
+        "bearing-0"
+      ],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": [
+    "mundusform",
+    "chamber",
+    "mundusform-converted",
+    "connector-seruinshallbg1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 14391
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19378
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19379
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19379
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19381
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19380
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19380
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19379
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19379
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 19378
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 14391
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 101314
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 69115
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 839702
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 101314
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 69115
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 839702
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 101314
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 69115
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 839702
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 101314
+      },
+      {
+        "plugin": "Dawnguard.esm",
+        "formId": 69115
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 839702
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 2304,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 768,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 768,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 1024,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 1024,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -768,
+        "y": 2048,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "SERuinsHallBg1Way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block SERuinsHallBg_room01"
+}

@@ -1,0 +1,320 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwefacadehallsm-sideroom01",
+  "type": "cap",
+  "size": {
+    "x": 8,
+    "y": 12,
+    "z": 1
+  },
+  "exits": [],
+  "tags": [
+    "mundusform",
+    "cap",
+    "mundusform-converted",
+    "connector-dwefacadehallsm1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 576660
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 489313
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 576660
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360894
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360889
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360894
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 372189
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 372189
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 489313
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360895
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360889
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360893
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 348439
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 489313
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360889
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 576660
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 372189
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360889
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 576660
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 372189
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 360894
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 489313
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 351246
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -512,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1792,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1536,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1280,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 1024,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 768,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 512,
+        "y": 512,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "DweFacadeHallSm1way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweFacadeHallSm_sideroom01"
+}

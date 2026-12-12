@@ -1,6 +1,6 @@
 # EXP-001 — Tile socket compatibility rules
 
-**Status:** running (offline slice done; in-engine spot-check blocked)  
+**Status:** running (offline R0+R1 done; in-engine spot-check blocked)  
 **Date:** 2026-08-27 (scaffold) · **Updated:** 2026-12-12  
 **Owner:** TBD  
 **Related:** `algorithms/layout-generation.md`, `prior-art/mundusform.md`, open-questions OQ-1, ADR 0004
@@ -57,7 +57,7 @@ Dungeonform offline generator uses a **different** predicate (`sockets.sockets_c
 
 ## Results
 
-### Offline R0 (2026-12-12)
+### Offline R0 + R1 (2026-12-12)
 
 | Metric | Value |
 |--------|--------|
@@ -65,6 +65,8 @@ Dungeonform offline generator uses a **different** predicate (`sockets.sockets_c
 | By type | hall 32, end 10, room 5, Entrance 3, exit 3 |
 | Total exits | 47 |
 | R0 matched | **47/47 (100%)** |
+| R1 quadsize match (among R0) | **47/47 (100%)** |
+| R1 mismatches / missing size | 0 / 0 |
 | Exit types with no provider | _none_ |
 
 Artifacts:
@@ -76,8 +78,8 @@ Artifacts:
 
 | Rule | False accept | False reject | Gen success | Notes |
 |------|--------------|--------------|-------------|-------|
-| R0 | TBD (SE) | TBD | TBD | Library is internally closed under string equality |
-| R1 | | | | Not run |
+| R0 | TBD (SE) | TBD | TBD | Library closed under string equality |
+| R1 | TBD (SE) | TBD | TBD | Offline: 100% quadsize agreement on R0 edges |
 | R2 | | | | Not run |
 | R3 | | | | Not run |
 
@@ -92,10 +94,10 @@ Artifacts:
 
 ## Decision / next
 
-- **R0 is sufficient for the shipped Dwemer/SE sample set** (closed graph of connector strings).  
-- Next offline: R1 (quadsize agreement on entrance vs exit rows).  
+- **R0 + R1 both pass at 100%** on the shipped Dwemer/SE sample set.  
+- Next offline: R2 heightDelta (needs Z on exits systematically).  
 - Next with SE: false accept/reject spot-checks; do not add heavy tag rules until R0/R1 fail in practice.  
-- Keep Dungeonform object-schema tag/`sizeClass` rules for offline gen; map via converter (BL-01).
+- Converter BL-01 landed (`tools/mundusform_convert.py`) for offline object-schema experiments.
 
 ---
 

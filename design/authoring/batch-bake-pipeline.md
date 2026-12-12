@@ -23,7 +23,7 @@ Player mods ship **static** cells. Optional light runtime variance is separate (
 | 1 | Batch layout IR (offline object tiles) | No | **Done** — `tools/batch_generate_layouts.py` |
 | 2 | Mundusform socket / coverage lint on `Blocks/` | No | **Partial** — `tools/analyze_mundusform_sockets.py` |
 | 3 | Seeded generate + Capture → `.pas` | **Yes** | Manual Path A ([golden-bake-pipeline.md](../../docs/guides/golden-bake-pipeline.md)) |
-| 4 | Apply `.pas` in SSEEdit to CELL | No (xEdit only) | **Planned** — `tools/xedit/` (BL-44) |
+| 4 | Apply `.pas` in SSEEdit to CELL | No (xEdit only) | **Started** — `tools/xedit/patch_pas_use_selected_cell.py` (needs real Capture `.pas`) |
 | 5 | CKPE navmesh polish | CK only | Per-cell light touch; batch TBD |
 | 6 | Package many ESPs / cells into FOMOD | No | Extend `build-nexus-release.ps1` profiles |
 

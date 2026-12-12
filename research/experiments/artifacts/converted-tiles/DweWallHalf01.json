@@ -1,0 +1,33 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwewallhalf01",
+  "type": "cap",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "exits": [],
+  "tags": [
+    "mundusform",
+    "cap",
+    "mundusform-converted",
+    "connector-dwefacadehallsm1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 380405
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [],
+    "entrance": {
+      "id": "DweFacadeHallSm1way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweWallHalf01"
+}

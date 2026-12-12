@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwehallbg1way01-exit",
+  "type": "exit",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "exits": [],
+  "tags": [
+    "mundusform",
+    "exit",
+    "mundusform-converted",
+    "connector-dwehallbg1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 243371
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 312679
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "DweHallBg1way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweHallBg1way01_exit"
+}

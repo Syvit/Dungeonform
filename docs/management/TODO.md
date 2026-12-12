@@ -3,7 +3,7 @@
 **Active and near-next work only.** Cap: keep unchecked items ≤ ~15. Move overflow to [BACKLOG.md](BACKLOG.md).
 
 **Last groomed:** 2026-12-12  
-**Focus goalposts:** GP-1.4 (blocked) · BL-44 xEdit · offline R1 sockets
+**Focus goalposts:** GP-1.4 (blocked on SE) · converter polish · xEdit e2e when Capture exists
 
 Legend: `[P0]` critical path · `[P1]` important · `[P2]` nice · link goalposts as `GP-x.y`
 
@@ -11,37 +11,34 @@ Legend: `[P0]` critical path · `[P1]` important · `[P2]` nice · link goalpost
 
 ## Now (do next)
 
-- [ ] `[P0]` **GP-1.4** When SE available: Path A bake + note under `research/experiments/`
-- [ ] `[P1]` BL-44: draft `DungeonformApplyBake.pas` stub from Mundusform `.pas` patterns
-- [ ] `[P1]` EXP-001 R1: extend analyzer for entrance/exit `quadsize` agreement
-- [ ] `[P2]` Optional FOMOD profile for theme bake packs (design only until ESPs exist)
+- [ ] `[P0]` **GP-1.4** When SE available: Capture → patch `.pas` → SSEEdit → CKPE; log under `research/experiments/`
+- [ ] `[P1]` Feed converted tiles into `batch_generate_layouts` / graph experiments (may need socket tag alignment)
+- [ ] `[P1]` EXP-001 R2: heightDelta offline analysis
+- [ ] `[P2]` Sample bake-index.json fixture (no real `.pas`) for docs
 
 ---
 
 ## Next (queued)
 
-- [ ] `[P1]` BL-01: Mundusform array → object-schema converter (offline)
 - [ ] `[P1]` Limited runtime variance Papyrus sketch (after first bake pack)
-- [ ] `[P2]` VS 2019 C++ (v142) on a build machine for AE DLL rebuild
+- [ ] `[P2]` VS 2019 C++ (v142) for AE DLL rebuild
 - [ ] `[P2]` Diff `hefftv/Mundusform` vs `kaosnyrb/Mundusform` (OQ-17)
 
 ---
 
 ## Waiting / blocked
 
-- [ ] `[P0]` GP-1.4 full close — **no SE** for Capture Area (docs + offline evidence ready)
+- [ ] `[P0]` GP-1.4 + xEdit e2e — **no SE** for Capture Area
 
 ---
 
 ## Done recently (trim monthly)
 
-- [x] **GP-1.5** ADR 0006 keep Mundusform/Undaunted names
-- [x] Batch bake + runtime variance design
-- [x] EXP-001 offline R0 + EXP-002 offline hashes
-- [x] **GP-1.2** / **GP-1.3** build recipe + capability inventory
-- [x] `batch_generate_layouts.py` + golden bake docs
-- [x] **GP-1.1** Mundusform submodule
-- [x] ADR 0004 + ADR 0005
+- [x] BL-44 started: `patch_pas_use_selected_cell.py` + `DungeonformApplyBake.pas`
+- [x] BL-01 started: `mundusform_convert.py` (53 blocks → object schema)
+- [x] EXP-001 R1 quadsize 100%
+- [x] GP-1.5 ADR 0006; batch bake + runtime variance design
+- [x] GP-1.1–1.3; offline batch layouts
 
 ---
 

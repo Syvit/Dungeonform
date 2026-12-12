@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- SSEEdit bake helpers: `tools/xedit/patch_pas_use_selected_cell.py` + `DungeonformApplyBake.pas` (BL-44).
+- Mundusform array → object-schema converter `tools/mundusform_convert.py` (BL-01); artifacts under `research/experiments/artifacts/converted-tiles/`.
+- EXP-001 R1 quadsize analysis (100% match on vendored Blocks).
 - ADR 0006: keep Mundusform/Undaunted names through bake MVP (GP-1.5).
 - Offline Mundusform socket analyzer (`tools/analyze_mundusform_sockets.py`); EXP-001 R0 closed at 100% on vendored Blocks.
 - EXP-002 offline seed hashes + `research/experiments/artifacts/`.

@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwehallbg1way01-entrance",
+  "type": "entrance",
+  "size": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": [
+        "DweHallBg1way01",
+        "mundusform",
+        "quad-128",
+        "bearing-0"
+      ],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": [
+    "mundusform",
+    "entrance",
+    "mundusform-converted",
+    "connector-entrance"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 243371
+      },
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 312679
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "Entrance",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweHallBg1way01_entrance"
+}

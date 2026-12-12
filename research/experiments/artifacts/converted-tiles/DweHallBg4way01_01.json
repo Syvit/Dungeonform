@@ -1,0 +1,98 @@
+{
+  "$schema": "../../schemas/tile.schema.json",
+  "id": "mundusform.dwehallbg4way01-01",
+  "type": "corridor",
+  "size": {
+    "x": 2,
+    "y": 2,
+    "z": 1
+  },
+  "exits": [
+    {
+      "dir": "S",
+      "tags": [
+        "DweHallBg1way01",
+        "mundusform",
+        "quad-128",
+        "bearing-0"
+      ],
+      "sizeClass": "M",
+      "required": true
+    },
+    {
+      "dir": "E",
+      "tags": [
+        "DweHallBg1way01",
+        "mundusform",
+        "quad-128",
+        "bearing-90"
+      ],
+      "sizeClass": "M",
+      "required": true
+    },
+    {
+      "dir": "W",
+      "tags": [
+        "DweHallBg1way01",
+        "mundusform",
+        "quad-128",
+        "bearing--90"
+      ],
+      "sizeClass": "M",
+      "required": true
+    }
+  ],
+  "tags": [
+    "mundusform",
+    "corridor",
+    "mundusform-converted",
+    "connector-dwehallbg1way01"
+  ],
+  "refs": {
+    "forms": [
+      {
+        "plugin": "Skyrim.esm",
+        "formId": 312678
+      }
+    ]
+  },
+  "navmesh": {
+    "quads": [
+      {
+        "x": 0,
+        "y": -256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 0,
+        "y": 256,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": 256,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      },
+      {
+        "x": -256,
+        "y": 0,
+        "z": 0,
+        "size": 128
+      }
+    ],
+    "entrance": {
+      "id": "DweHallBg1way01",
+      "quadsize": 128
+    }
+  },
+  "description": "Converted from Mundusform block DweHallBg4way01_01"
+}

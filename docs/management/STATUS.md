@@ -25,17 +25,16 @@
 
 ## What just landed
 
-- ADR 0006 — keep Mundusform/Undaunted names through bake MVP  
-- Batch bake + runtime variance design docs  
-- `analyze_mundusform_sockets.py` — EXP-001 R0 **100%** on 53 blocks  
-- EXP-002 offline hashes for seeds 1,2,42,1337  
-- `tools/xedit/README.md` stub (BL-44)  
+- BL-44: `.pas` selected-cell patcher + SSEEdit stub  
+- BL-01: Mundusform → object-schema converter (53 tiles)  
+- EXP-001 R0+R1 both **100%** on vendored Blocks  
+- Earlier: ADR 0006, batch-bake design, offline layout batch  
 
 ## What is next
 
-1. When SE is available: Path A bake + experiment log → close GP-1.4.  
-2. Implement `tools/xedit` apply helper (BL-44) using captured `.pas` fixtures.  
-3. R1 socket analysis (quadsize) offline.  
+1. When SE is available: Capture → `patch_pas_use_selected_cell.py` → SSEEdit → CKPE → close GP-1.4.  
+2. Try offline gen against converted Mundusform tiles (socket tags).  
+3. EXP-001 R2 heightDelta.  
 
 ## How to refresh this file
 
