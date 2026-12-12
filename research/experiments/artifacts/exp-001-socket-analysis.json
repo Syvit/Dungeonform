@@ -1,0 +1,601 @@
+{
+  "blocksDir": "G:/Dev/hefftv/Dungeonform/vendor/Mundusform/datafiles/Mundusform/Blocks",
+  "blockFileCount": 53,
+  "parsedOk": 53,
+  "parseErrors": [],
+  "byType": {
+    "hall": 32,
+    "Entrance": 3,
+    "exit": 3,
+    "room": 5,
+    "end": 10
+  },
+  "uniqueEntranceIds": [
+    "DweFacadeHallSm1way01",
+    "DweHallBg1way01",
+    "Entrance",
+    "SERuinsHallBg1Way01"
+  ],
+  "exitTypeCounts": {
+    "DweFacadeHallSm1way01": 26,
+    "DweHallBg1way01": 15,
+    "SERuinsHallBg1Way01": 6
+  },
+  "r0": {
+    "description": "exittype string equality vs some block entranceId",
+    "totalExits": 47,
+    "matchedExits": 47,
+    "unmatchedExits": {},
+    "matchRate": 1.0,
+    "entranceIdsNeverUsedAsExitTarget": [
+      "Entrance"
+    ],
+    "exitTypesWithNoProvider": []
+  },
+  "blocks": [
+    {
+      "path": "DweFacadeHallSm1way01.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way01_Enterance.json",
+      "type": "Entrance",
+      "entranceId": "Entrance",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 24,
+      "navCount": 29
+    },
+    {
+      "path": "DweFacadeHallSm1way01_Exit.json",
+      "type": "exit",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 24,
+      "navCount": 33
+    },
+    {
+      "path": "DweFacadeHallSm1way02.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way03.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way04.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way05.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way06.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 5,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way07.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 5,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way08.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 5,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1way09.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 5,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1wayRamp01_down.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm1wayRamp01_up.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm2way01_NE.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm2way01_NE03.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm2way01_NW.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm2way01_NW03.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 3
+    },
+    {
+      "path": "DweFacadeHallSm4way01.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01",
+        "DweFacadeHallSm1way01",
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 3,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "DweFacadeHallSm_room02.json",
+      "type": "room",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 24,
+      "navCount": 59
+    },
+    {
+      "path": "DweFacadeHallSm_room03.json",
+      "type": "room",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01",
+        "DweFacadeHallSm1way01",
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 3,
+      "formCount": 26,
+      "navCount": 59
+    },
+    {
+      "path": "DweFacadeHallSm_room04.json",
+      "type": "room",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01",
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 2,
+      "formCount": 25,
+      "navCount": 59
+    },
+    {
+      "path": "DweFacadeHallSm_sideroom01.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 23,
+      "navCount": 33
+    },
+    {
+      "path": "DweFacadeHallSmEndCap01.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 1,
+      "navCount": 0
+    },
+    {
+      "path": "DweFacadeHallSmEndCap02.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 2,
+      "navCount": 0
+    },
+    {
+      "path": "DweFacadeHallSmEndCap03.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 3,
+      "navCount": 0
+    },
+    {
+      "path": "DweFacadeHallSmEndCap04.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 3,
+      "navCount": 0
+    },
+    {
+      "path": "DweFacadeHallSmEndCap05.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 2,
+      "navCount": 0
+    },
+    {
+      "path": "DweFacadeHallSmtoBg.json",
+      "type": "hall",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBg1way01_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg1way01_02.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 5,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg1way01_03.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 3,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg1way01_end.json",
+      "type": "end",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBg1way01_entrance.json",
+      "type": "Entrance",
+      "entranceId": "Entrance",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBg1way01_exit.json",
+      "type": "exit",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 2,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBg1way01_room01.json",
+      "type": "room",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 9,
+      "navCount": 17
+    },
+    {
+      "path": "DweHallBg1way01toSm.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweFacadeHallSm1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBg2way01NE_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg2way01NE_02.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg2way01NW_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg2way01NW_02.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBg4way01_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01",
+        "DweHallBg1way01",
+        "DweHallBg1way01"
+      ],
+      "exitCount": 3,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "DweHallBgRampdown_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweHallBgRampup_01.json",
+      "type": "hall",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [
+        "DweHallBg1way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweWallbg01.json",
+      "type": "end",
+      "entranceId": "DweHallBg1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 1,
+      "navCount": 3
+    },
+    {
+      "path": "DweWallHalf01.json",
+      "type": "end",
+      "entranceId": "DweFacadeHallSm1way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 1,
+      "navCount": 0
+    },
+    {
+      "path": "SERuinsHallBg1Way01_01.json",
+      "type": "hall",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBg1Way01_02.json",
+      "type": "hall",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 7,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBg_end.json",
+      "type": "end",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 2,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBg_entrance.json",
+      "type": "Entrance",
+      "entranceId": "Entrance",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 2,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBg_exit.json",
+      "type": "exit",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [],
+      "exitCount": 0,
+      "formCount": 2,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBg_room01.json",
+      "type": "room",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 23,
+      "navCount": 61
+    },
+    {
+      "path": "SERuinsHallBgNE_01.json",
+      "type": "hall",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    },
+    {
+      "path": "SERuinsHallBgNW_01.json",
+      "type": "hall",
+      "entranceId": "SERuinsHallBg1Way01",
+      "exitTypes": [
+        "SERuinsHallBg1Way01"
+      ],
+      "exitCount": 1,
+      "formCount": 1,
+      "navCount": 5
+    }
+  ]
+}

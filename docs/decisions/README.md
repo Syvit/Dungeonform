@@ -24,6 +24,7 @@ Each ADR is `NNNN-short-kebab-title.md` with:
 | [0003](0003-offline-generator-and-ck-packaging.md) | Offline generator CI + Data-manifest CK packaging | Accepted |
 | [0004](0004-mundusform-block-format-and-upload.md) | Mundusform block JSON as runtime tile format; Blocks/ install path | Accepted |
 | [0005](0005-ck-authoring-helper-baked-variety.md) | CK authoring helper + baked variety (limited runtime) | Accepted |
+| [0006](0006-keep-mundusform-undaunted-names.md) | Keep Mundusform/Undaunted names through bake MVP | Accepted |
 
 ## Process
 

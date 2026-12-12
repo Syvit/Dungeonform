@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- ADR 0006: keep Mundusform/Undaunted names through bake MVP (GP-1.5).
+- Offline Mundusform socket analyzer (`tools/analyze_mundusform_sockets.py`); EXP-001 R0 closed at 100% on vendored Blocks.
+- EXP-002 offline seed hashes + `research/experiments/artifacts/`.
+- Batch bake + limited runtime variance design (`design/authoring/batch-bake-pipeline.md`, `design/ux/runtime-variance.md`); `tools/xedit/README.md` stub.
 - GP-1.2 build recipe ([`docs/guides/mundusform-build.md`](docs/guides/mundusform-build.md)): VS2019/`v142`, prebuilt 1.5.97 DLL, MSBuild gap notes.
 - GP-1.3 capability inventory ([`docs/architecture/mundusform-capability-inventory.md`](docs/architecture/mundusform-capability-inventory.md)).
 - Golden bake guide + offline batch layouts (`docs/guides/golden-bake-pipeline.md`, `tools/batch_generate_layouts.py`) for ADR 0005 authoring helper.

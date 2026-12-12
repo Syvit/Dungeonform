@@ -3,7 +3,7 @@
 **Active and near-next work only.** Cap: keep unchecked items ≤ ~15. Move overflow to [BACKLOG.md](BACKLOG.md).
 
 **Last groomed:** 2026-12-12  
-**Focus goalposts:** GP-1.4 · GP-1.5 · batch ESP bake
+**Focus goalposts:** GP-1.4 (blocked) · BL-44 xEdit · offline R1 sockets
 
 Legend: `[P0]` critical path · `[P1]` important · `[P2]` nice · link goalposts as `GP-x.y`
 
@@ -11,48 +11,42 @@ Legend: `[P0]` critical path · `[P1]` important · `[P2]` nice · link goalpost
 
 ## Now (do next)
 
-- [ ] `[P0]` **GP-1.4** Record one successful in-game Path A bake under `research/experiments/`
-- [ ] `[P0]` Deploy `vendor/Mundusform/datafiles` via MO2; verify SKSE load on your SE build
-- [ ] `[P1]` Install/verify **CKPE**; `.\tools\check-deps.ps1` REQ OK
-- [ ] `[P1]` **GP-1.5** ADR: keep `Undaunted` namespace vs rename to Dungeonform
-- [ ] `[P1]` Design SSEEdit batch apply for N seeds → N cells (100s of dungeons)
+- [ ] `[P0]` **GP-1.4** When SE available: Path A bake + note under `research/experiments/`
+- [ ] `[P1]` BL-44: draft `DungeonformApplyBake.pas` stub from Mundusform `.pas` patterns
+- [ ] `[P1]` EXP-001 R1: extend analyzer for entrance/exit `quadsize` agreement
+- [ ] `[P2]` Optional FOMOD profile for theme bake packs (design only until ESPs exist)
 
 ---
 
 ## Next (queued)
 
-- [ ] `[P1]` Kick **EXP-001** / **EXP-002** socket + seed parity notes
+- [ ] `[P1]` BL-01: Mundusform array → object-schema converter (offline)
+- [ ] `[P1]` Limited runtime variance Papyrus sketch (after first bake pack)
+- [ ] `[P2]` VS 2019 C++ (v142) on a build machine for AE DLL rebuild
 - [ ] `[P2]` Diff `hefftv/Mundusform` vs `kaosnyrb/Mundusform` (OQ-17)
-- [ ] `[P1]` Limited runtime enemy/loot variance design for packaging mods (engine-safe)
-- [ ] `[P2]` VS 2019 C++ (v142) on build machine to rebuild DLL for AE if needed
 
 ---
 
 ## Waiting / blocked
 
-- [ ] `[P0]` GP-1.4 full close blocked on local SE + SSEEdit + CKPE run (docs + offline batch already landed)
+- [ ] `[P0]` GP-1.4 full close — **no SE** for Capture Area (docs + offline evidence ready)
 
 ---
 
 ## Done recently (trim monthly)
 
-- [x] **GP-1.2** [`mundusform-build.md`](../guides/mundusform-build.md)
-- [x] **GP-1.3** [`mundusform-capability-inventory.md`](../architecture/mundusform-capability-inventory.md)
-- [x] Offline batch helper `tools/batch_generate_layouts.py` + golden bake docs
-- [x] **GP-1.1** Mundusform submodule `vendor/Mundusform` @ `4f7b2fb`
-- [x] ADR 0004 + ADR 0005 (Blocks/ + CK authoring / baked variety)
-- [x] Phase 0 scaffold + management system
-- [x] **GP-0.6** Offline generator + pytest green
-- [x] **GP-1.6** CK install/uninstall + dependency stack
-- [x] ADR 0003; OQ-3 provisional bake-first
+- [x] **GP-1.5** ADR 0006 keep Mundusform/Undaunted names
+- [x] Batch bake + runtime variance design
+- [x] EXP-001 offline R0 + EXP-002 offline hashes
+- [x] **GP-1.2** / **GP-1.3** build recipe + capability inventory
+- [x] `batch_generate_layouts.py` + golden bake docs
+- [x] **GP-1.1** Mundusform submodule
+- [x] ADR 0004 + ADR 0005
 
 ---
 
 ## Grooming checklist
 
-When grooming this file:
-
-1. Move finished items to **Done recently** (or delete if already in CHANGELOG).
-2. Pull next items from [BACKLOG.md](BACKLOG.md) only if under the cap.
-3. Update [STATUS.md](STATUS.md) active goalpost focus.
-4. Tick matching boxes in [GOALPOSTS.md](GOALPOSTS.md) when acceptance is truly met.
+1. Move finished items to **Done recently**.  
+2. Pull from [BACKLOG.md](BACKLOG.md) under the cap.  
+3. Update [STATUS.md](STATUS.md) + [GOALPOSTS.md](GOALPOSTS.md).  

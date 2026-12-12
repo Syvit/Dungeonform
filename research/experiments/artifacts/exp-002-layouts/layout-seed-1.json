@@ -1,0 +1,229 @@
+{
+  "attempt": 0,
+  "hash": "6c26cce092873c8cce41dca52f7e91ea38a8307c293697e9288b74af39d5f8e1",
+  "placements": [
+    {
+      "tags": [
+        "nordic",
+        "entrance",
+        "example"
+      ],
+      "tileId": "example.entrance.gate-01",
+      "type": "entrance",
+      "x": 0,
+      "y": 0,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "corridor",
+        "example"
+      ],
+      "tileId": "example.corridor.straight-01",
+      "type": "corridor",
+      "x": 0,
+      "y": -2,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": 0,
+      "y": -6,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": -6,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 4,
+      "y": -6,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": -3,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -6,
+      "y": -6,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "corridor",
+        "example"
+      ],
+      "tileId": "example.corridor.straight-01",
+      "type": "corridor",
+      "x": -3,
+      "y": -8,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": 7,
+      "y": -6,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 4,
+      "y": -3,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": 4,
+      "y": -9,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": -3,
+      "y": 0,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": -6,
+      "y": -3,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -6,
+      "y": -9,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": -8,
+      "y": -5,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": -11,
+      "yaw": 0,
+      "z": 0
+    }
+  ],
+  "requestTheme": "nordic",
+  "seed": 1,
+  "stats": {
+    "edgeCount": 15,
+    "hasExit": true,
+    "occupiedCells": 67,
+    "reachability": true,
+    "rejectCount": 2,
+    "tileCount": 16
+  }
+}

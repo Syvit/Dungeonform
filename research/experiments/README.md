@@ -39,5 +39,5 @@ Reproducible trials for Dungeonform research. Each experiment is a markdown file
 
 | ID | Title | Status |
 |----|-------|--------|
-| [EXP-001](EXP-001-tile-socket-compat.md) | Tile socket compatibility rules | planned |
-| [EXP-002](EXP-002-seeded-layout.md) | Seeded layout reproducibility | planned |
+| [EXP-001](EXP-001-tile-socket-compat.md) | Tile socket compatibility rules | running (offline R0 done) |
+| [EXP-002](EXP-002-seeded-layout.md) | Seeded layout reproducibility | running (offline hashes done) |

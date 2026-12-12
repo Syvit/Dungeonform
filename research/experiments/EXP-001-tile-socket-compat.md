@@ -1,9 +1,9 @@
 # EXP-001 — Tile socket compatibility rules
 
-**Status:** planned  
-**Date:** 2026-08-27 (scaffold)  
+**Status:** running (offline slice done; in-engine spot-check blocked)  
+**Date:** 2026-08-27 (scaffold) · **Updated:** 2026-12-12  
 **Owner:** TBD  
-**Related:** `algorithms/layout-generation.md`, `prior-art/mundusform.md`, open-questions OQ-1
+**Related:** `algorithms/layout-generation.md`, `prior-art/mundusform.md`, open-questions OQ-1, ADR 0004
 
 ---
 
@@ -26,25 +26,21 @@ Draft predicate fields:
 
 ## Setup
 
-- **Tileset:** Start with Mundusform `DweFacadeHallSm*` + endcaps/rooms (subset ≤ 15 blocks).
-- **Implementation options (pick one and record):**
-  - A. Offline script reading Mundusform JSON, simulating joins only (no SE).
-  - B. Instrument Mundusform / fork to log accept/reject reasons.
-- **Environment:** document tool versions + commit hashes.
+- **Tileset:** Vendored `vendor/Mundusform/datafiles/Mundusform/Blocks/*.json` (top-level only; 53 files @ `4f7b2fb`).
+- **Implementation:** Offline script `tools/analyze_mundusform_sockets.py` (option A — no SE).
+- **Environment:** Windows; Dungeonform main; Mundusform submodule `4f7b2fb`.
 
 ---
 
 ## Method
 
-1. Define socket schema JSON (even if converted from Mundusform arrays).
-2. Enumerate all ordered pairs `(exitSocket, entranceSocket)` in the subset.
-3. Classify each pair: `compatible` / `incompatible` / `ambiguous` under:
-   - Rule R0: string type equality only (Mundusform).
-   - Rule R1: R0 + matching `quadsize`.
-   - Rule R2: R1 + `|heightDelta| ≤ threshold`.
-   - Rule R3: R2 + tag allow-list.
-4. Spot-check 10 borderline pairs in-engine (visual gap, nav walk).
-5. Optionally run graph growth with R0 vs R2 for N seeds; compare failure rate / average retries.
+1. Parse Mundusform array JSON; collect `type`, entrance id, exit types.  
+2. **R0:** each exit type string must equal some block’s entrance id.  
+3. (Later) R1–R3 + in-engine spot checks when SE is available.
+
+Offline analyzer also records type histogram and orphan entrance ids.
+
+Dungeonform offline generator uses a **different** predicate (`sockets.sockets_compatible`: sizeClass + tag intersection) on object-schema tiles — not comparable 1:1 until a converter exists.
 
 ---
 
@@ -53,45 +49,57 @@ Draft predicate fields:
 | Metric | Definition |
 |--------|------------|
 | Pair coverage | % of pairs classified non-ambiguous |
-| False accept rate | Joins allowed by rules but fail visual/nav check |
-| False reject rate | Joins rejected but look fine in-engine |
-| Gen success rate | % of seeds that complete without breaker abort |
-| Mean retries | Attempts until success |
+| R0 match rate | exits whose type has ≥1 entrance provider |
+| False accept / reject | Needs SE spot-check |
+| Gen success rate | Needs SE / Mundusform BuildRift |
 
 ---
 
 ## Results
 
-_Pending._
+### Offline R0 (2026-12-12)
+
+| Metric | Value |
+|--------|--------|
+| Parsed blocks | 53/53 |
+| By type | hall 32, end 10, room 5, Entrance 3, exit 3 |
+| Total exits | 47 |
+| R0 matched | **47/47 (100%)** |
+| Exit types with no provider | _none_ |
+
+Artifacts:
+
+- [`artifacts/exp-001-socket-summary.md`](artifacts/exp-001-socket-summary.md)
+- [`artifacts/exp-001-socket-analysis.json`](artifacts/exp-001-socket-analysis.json)
+
+**Note:** Block `type` strings are inconsistently capitalized (`Entrance` vs `hall`). Matching for generation roles should normalize case; R0 connector ids are separate strings (mesh/tileset names).
 
 | Rule | False accept | False reject | Gen success | Notes |
 |------|--------------|--------------|-------------|-------|
-| R0 | | | | |
-| R1 | | | | |
-| R2 | | | | |
-| R3 | | | | |
+| R0 | TBD (SE) | TBD | TBD | Library is internally closed under string equality |
+| R1 | | | | Not run |
+| R2 | | | | Not run |
+| R3 | | | | Not run |
 
 ---
 
 ## Artifacts
 
-- Compatibility matrix CSV/MD (path TBD)
-- Example failing screenshots (path TBD)
-- Schema draft path TBD
+- Compatibility summary + full JSON under `artifacts/`
+- In-engine screenshots: pending SE
 
 ---
 
 ## Decision / next
 
-_Pending._ Possible outcomes:
-
-- Adopt R2 as library validation at load time.
-- Extend Mundusform JSON with explicit socket objects.
-- Feed matrix into WFC adjacency (phase 2).
+- **R0 is sufficient for the shipped Dwemer/SE sample set** (closed graph of connector strings).  
+- Next offline: R1 (quadsize agreement on entrance vs exit rows).  
+- Next with SE: false accept/reject spot-checks; do not add heavy tag rules until R0/R1 fail in practice.  
+- Keep Dungeonform object-schema tag/`sizeClass` rules for offline gen; map via converter (BL-01).
 
 ---
 
 ## Notes / speculation
 
 - `[SPECULATION]` Bearing should be normalized mod 360; float noise will need an ε or discrete snap.
-- `[UNKNOWN]` Whether different connector *names* that are geometrically identical exist in the sample set (aliases).
+- `[FACT]` Active `Blocks/` folder alone is R0-complete; `disabled/` / `old/` are not loaded by Mundusform.

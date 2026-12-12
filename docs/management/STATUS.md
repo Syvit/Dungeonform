@@ -1,48 +1,42 @@
 # Status
 
 **Last updated:** 2026-12-12  
-**Current phase:** **Phase 1 (Ingest Mundusform)** — GP-1.1–1.3 done; GP-1.4 in progress  
+**Current phase:** **Phase 1** — GP-1.1–1.3 + 1.5–1.6 done; **GP-1.4 blocked** (no SE)  
 **Current milestone:** [M1 Buildable Mundusform base](MILESTONES.md#m1--buildable-mundusform-base)  
-**Active goalpost focus:** **GP-1.4** one recorded in-game bake · batch authoring · GP-1.5 rename ADR
+**Active goalpost focus:** Unblock GP-1.4 when SE returns · batch ESP design · offline tooling
 
 ## Snapshot
 
 | Field | Value |
 | --- | --- |
-| Product | Seeded CK authoring helper → **baked variety** ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)) |
-| Repo state | Mundusform submodule; build recipe + capability inventory; offline batch layouts; in-game bake pending local SE run |
-| Version | `0.0.0-scaffold` ([VERSION](../../VERSION)) |
-| Upstream | [hefftv/Mundusform](https://github.com/hefftv/Mundusform) @ `4f7b2fb` |
-| Blockers | Agent host lacks VS C++/v142 (use prebuilt 1.5.97 DLL); GP-1.4 needs one human Path A run |
+| Product | Seeded CK authoring helper → baked variety ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)) |
+| Repo state | Submodule + build/inventory docs; offline batch + socket lint; rename ADR done |
+| Version | `0.0.0-scaffold` |
+| Upstream | Mundusform @ `4f7b2fb` |
+| Blockers | **GP-1.4** needs one in-game Capture → SSEEdit → CKPE run |
 
 ## Progress by phase
 
 | Phase | Name | Status | Goalposts |
 | --- | --- | --- | --- |
-| 0 | Scaffold | **Done** | GP-0.* incl. GP-0.6 |
-| 1 | Ingest Mundusform | **In progress** | GP-1.1–1.3 + 1.6 done; GP-1.4 in_progress; GP-1.5 open |
-| 2 | Generator core | Partial offline preview | Port `dungeonform_gen` → SKSE later |
-| 3 | Navmesh hardening | Not started | GP-3.* |
-| 4 | Runtime / SkyMP readiness | Deferred for player path | Light variance only (ADR 0005) |
-| 5 | Author tooling | Batch offline layouts | GP-5.* |
+| 0 | Scaffold | **Done** | GP-0.* |
+| 1 | Ingest Mundusform | **In progress** | 1.1–1.3, 1.5, 1.6 done; **1.4 blocked** |
+| 2+ | Generator / nav / runtime | Partial offline | See GOALPOSTS |
 
 ## What just landed
 
-- GP-1.2 [`mundusform-build.md`](../guides/mundusform-build.md)  
-- GP-1.3 [`mundusform-capability-inventory.md`](../architecture/mundusform-capability-inventory.md)  
-- GP-1.4 docs + `tools/batch_generate_layouts.py`  
-- Earlier: submodule, ADR 0004/0005, packaging Blocks README  
+- ADR 0006 — keep Mundusform/Undaunted names through bake MVP  
+- Batch bake + runtime variance design docs  
+- `analyze_mundusform_sockets.py` — EXP-001 R0 **100%** on 53 blocks  
+- EXP-002 offline hashes for seeds 1,2,42,1337  
+- `tools/xedit/README.md` stub (BL-44)  
 
-## What is next (pull from TODO)
+## What is next
 
-1. Complete one in-game Path A bake; log under `research/experiments/` → close GP-1.4.  
-2. GP-1.5 rename/packaging ADR.  
-3. Automate SSEEdit apply / multi-seed ESP loop for “100s of dungeons”.  
-
-## Risks to watch
-
-See [RISKS.md](RISKS.md). Top: build-environment fragility (R1), navmesh quality (R2), AE vs 1.5.97 prebuilt DLL.
+1. When SE is available: Path A bake + experiment log → close GP-1.4.  
+2. Implement `tools/xedit` apply helper (BL-44) using captured `.pas` fixtures.  
+3. R1 socket analysis (quadsize) offline.  
 
 ## How to refresh this file
 
-On each meaningful session end: update **Last updated**, **Active goalpost focus**, **What just landed**, and checkboxes in [TODO.md](TODO.md) / [GOALPOSTS.md](GOALPOSTS.md).
+Update on session end: focus, landed, blockers, GOALPOSTS/TODO ticks.

@@ -82,16 +82,17 @@ Pytest already covers determinism/reachability. Offline tiles use `schemas/tile.
 
 ## Path C — Batch baked variety (target tooling)
 
-Goal: **N seeds → N baked cells** with little hand work.
+Full design: [`design/authoring/batch-bake-pipeline.md`](../../design/authoring/batch-bake-pipeline.md).
 
 | Stage | Status |
 | --- | --- |
 | Batch offline layouts | **Available** — `tools/batch_generate_layouts.py` |
-| Batch Mundusform SpawnRift + Capture | **Manual** today (Path A per seed) |
-| Headless / scripted SSEEdit apply | **Planned** |
-| CKPE navmesh batch | Still expect light per-cell polish |
+| Blocks socket lint (R0) | **Available** — `tools/analyze_mundusform_sockets.py` |
+| Batch Mundusform SpawnRift + Capture | **Manual** (needs SE) |
+| Scripted SSEEdit apply | **Stub** — `tools/xedit/README.md` |
+| CKPE navmesh batch | Light per-cell polish expected |
 
-Until automation lands, authors run Path A in a loop and track seed → ESP in a spreadsheet or `Dungeonform/layouts/` sidecar notes.
+Until SE returns, use offline batch + socket lint; track bake index when captures exist.
 
 ---
 

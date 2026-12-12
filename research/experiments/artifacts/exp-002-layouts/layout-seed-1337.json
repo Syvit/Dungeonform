@@ -1,0 +1,243 @@
+{
+  "attempt": 1,
+  "hash": "4959573bd2ef979c21c21f2164ad7db4c59c84ba15815c9c8bbec17a51d4a25b",
+  "placements": [
+    {
+      "tags": [
+        "nordic",
+        "entrance",
+        "example"
+      ],
+      "tileId": "example.entrance.gate-01",
+      "type": "entrance",
+      "x": 0,
+      "y": 0,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 3,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": 3,
+      "y": -4,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 6,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 3,
+      "y": 3,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": -1,
+      "y": -4,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": 7,
+      "y": -4,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "corridor",
+        "example"
+      ],
+      "tileId": "example.corridor.straight-01",
+      "type": "corridor",
+      "x": 6,
+      "y": -2,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 9,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": 6,
+      "y": 3,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": 3,
+      "y": 6,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": 0,
+      "y": 3,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -1,
+      "y": -7,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": -5,
+      "y": -4,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "corridor",
+        "example"
+      ],
+      "tileId": "example.corridor.straight-01",
+      "type": "corridor",
+      "x": 9,
+      "y": -2,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "corridor",
+        "example"
+      ],
+      "tileId": "example.corridor.straight-01",
+      "type": "corridor",
+      "x": 12,
+      "y": 0,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": 10,
+      "y": -4,
+      "yaw": 0,
+      "z": 0
+    }
+  ],
+  "requestTheme": "nordic",
+  "seed": 1337,
+  "stats": {
+    "edgeCount": 16,
+    "hasExit": true,
+    "occupiedCells": 74,
+    "reachability": true,
+    "rejectCount": 2,
+    "tileCount": 17
+  }
+}

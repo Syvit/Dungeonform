@@ -1,0 +1,227 @@
+{
+  "attempt": 1,
+  "hash": "6dfa134eef8335ebd0488dea3ca130d409200d40545bcc54c586fcb0db0cc997",
+  "placements": [
+    {
+      "tags": [
+        "nordic",
+        "entrance",
+        "example"
+      ],
+      "tileId": "example.entrance.gate-01",
+      "type": "entrance",
+      "x": 0,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": 0,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": 3,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -6,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": -3,
+      "y": -4,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "chamber",
+        "treasure-capable",
+        "example"
+      ],
+      "tileId": "example.chamber.small-01",
+      "type": "chamber",
+      "x": 0,
+      "y": 3,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -3,
+      "y": 6,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -6,
+      "y": 3,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "exit",
+        "boss",
+        "example"
+      ],
+      "tileId": "example.exit.portal-01",
+      "type": "exit",
+      "x": -9,
+      "y": 0,
+      "yaw": 270,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "junction",
+        "example"
+      ],
+      "tileId": "example.junction.fourway-01",
+      "type": "junction",
+      "x": -6,
+      "y": -3,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": -2,
+      "y": -6,
+      "yaw": 0,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": 1,
+      "y": 7,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": 4,
+      "y": 4,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": 0,
+      "y": 7,
+      "yaw": 90,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": -2,
+      "y": 9,
+      "yaw": 180,
+      "z": 0
+    },
+    {
+      "tags": [
+        "nordic",
+        "cap",
+        "example"
+      ],
+      "tileId": "example.cap.deadend-01",
+      "type": "cap",
+      "x": -5,
+      "y": 7,
+      "yaw": 270,
+      "z": 0
+    }
+  ],
+  "requestTheme": "nordic",
+  "seed": 42,
+  "stats": {
+    "edgeCount": 15,
+    "hasExit": true,
+    "occupiedCells": 56,
+    "reachability": true,
+    "rejectCount": 0,
+    "tileCount": 16
+  }
+}

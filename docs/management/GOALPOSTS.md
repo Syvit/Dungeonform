@@ -96,19 +96,20 @@ Explicit pass/fail targets for Dungeonform. **This is the source of truth for pr
 
 | | |
 | --- | --- |
-| **Status** | in_progress |
+| **Status** | blocked |
 | **Depends on** | GP-1.2 |
 | **Acceptance** | Documented steps: generate rift-style layout → capture/export `.pas` (or equivalent) → apply in SSEEdit → load in SE. At least one successful run recorded (notes + screenshots optional). |
-| **Evidence** | Docs: [`golden-bake-pipeline.md`](../guides/golden-bake-pipeline.md) + offline batch `tools/batch_generate_layouts.py`. **Pending:** one recorded in-game Path A success under `research/experiments/`. |
+| **Evidence** | Docs + offline batch done. **Blocked:** no SE available for Path A capture (2026-12-12). Unblock by logging one bake under `research/experiments/`. |
+| **Blocker** | Local Skyrim SE / SKSE session required |
 
 ### GP-1.5 — Dungeonform rename / packaging decision
 
 | | |
 | --- | --- |
-| **Status** | open |
+| **Status** | done |
 | **Depends on** | GP-1.3 |
 | **Acceptance** | ADR (0004+) deciding: keep `Undaunted` project name temporarily vs rename plugin/namespace now; recorded in `docs/decisions/`. |
-| **Evidence** | |
+| **Evidence** | [ADR 0006](../decisions/0006-keep-mundusform-undaunted-names.md) — keep Mundusform/Undaunted through bake MVP |
 
 ### GP-1.6 — CK Data install / uninstall
 
