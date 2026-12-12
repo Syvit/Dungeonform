@@ -1,6 +1,6 @@
 # Creation Kit integration
 
-Dungeonform (and Mundusform) do **not** generate dungeons inside the Creation Kit. CK loads the plugin ESP and is used to **polish navmesh** after an SSEEdit bake. Runtime/offline generation is separate.
+Dungeonform’s product target is a **CK authoring helper** that batch-bakes many **seeded** dungeons into ESP cells ([ADR 0005](../decisions/0005-ck-authoring-helper-baked-variety.md)). Creation Kit itself does not run the procedural stitcher: generation + bake happen in the toolbench (offline CLI and/or Mundusform SKSE capture → SSEEdit `.pas`); **CK + CKPE polish navmesh** and save. Players get **baked variety**, not full runtime PlaceAtMe regen.
 
 ```mermaid
 flowchart LR
